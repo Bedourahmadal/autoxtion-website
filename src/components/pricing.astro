@@ -13,7 +13,7 @@ const { plan } = Astro.props;
         class="mt-3 text-2xl font-bold text-black md:text-3xl">
         {plan.price}
       </p>
-    </div><ul class="grid mt-8 text-start gap-y-4">
+    </div>{plan.bio && <p class="mt-6 text-start leading-relaxed text-slate-600">{plan.bio}</p>}<ul class:list={["grid text-start gap-y-4", plan.bio ? "mt-6" : "mt-8"]}>
       {
         plan.features.map((item) => (
           <li class="flex items-start gap-3 text-gray-800">
