@@ -201,7 +201,7 @@
         "image": "solution-xr",
         "alt": "A museum visitor pointing a tablet at an ancient clay vessel, with its digital model and details on the screen",
         "title": "Interactive XR Experiences",
-        "text": "AR, VR and MR experiences that add interactive digital layers to places, content and physical objects.",
+        "text": "Interactive AR, VR and MR experiences that connect digital content with real-world environments.",
         "more": "Details"
       }
     ],
@@ -248,13 +248,8 @@
       },
       {
         "name": "Culture & Heritage",
-        "text": "We design visitor experiences, digital guides and interactive artworks that tell the story of a place and answer its visitors’ questions.",
-        "points": [
-          "Visitor and exhibition experiences",
-          "Digital guides and characters",
-          "Spatial storytelling and interactive artworks",
-          "Browser-based AR, with no app to install"
-        ]
+        "text": "Digital solutions and immersive experiences serving the cultural and heritage field, with extended reality and artificial intelligence technologies.",
+        "points": []
       }
     ],
     "stack": {

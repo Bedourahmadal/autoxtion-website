@@ -241,10 +241,10 @@
     },
     "en": {
       "title": "Interactive XR Experiences — AUTOXTION",
-      "description": "AR, VR and MR experiences that add a digital layer to a place, an artwork or a product.",
+      "description": "Developing interactive digital experiences using augmented, virtual and mixed reality technologies, to connect digital content with real-world environments and offer innovative ways to interact and explore.",
       "crumb": "Interactive XR Experiences",
       "h1": "Interactive XR Experiences",
-      "lead": "AR, VR and MR experiences that add a digital layer to a place, an artwork or a product.",
+      "lead": "Developing interactive digital experiences using augmented, virtual and mixed reality technologies, to connect digital content with real-world environments and offer innovative ways to interact and explore.",
       "hero": {
         "image": "solution-xr",
         "alt": "A museum visitor pointing a tablet at an ancient clay vessel, with its digital model and details on the screen"
@@ -254,20 +254,20 @@
       "for_title": "Who it is for",
       "items": [
         {
-          "title": "Visitor and exhibition experiences",
-          "text": "Telling visitors the story of the place."
+          "title": "3D content",
+          "text": "Displaying interactive digital models and elements using extended reality technologies."
         },
         {
-          "title": "Digital guides and characters",
-          "text": "Answering questions, and holding a conversation with AI where it helps."
+          "title": "Digital interaction",
+          "text": "Experiences that let users interact with content in multiple ways."
         },
         {
-          "title": "Spatial storytelling and interactive art",
-          "text": "Content that responds to the place and the visitor."
+          "title": "Immersive environments and experiences",
+          "text": "Designing digital experiences tied to different contexts and environments."
         },
         {
-          "title": "Browser-based AR",
-          "text": "No app to install."
+          "title": "Extended reality solutions",
+          "text": "Developing experiences compatible with devices and platforms that support XR technologies."
         }
       ],
       "why": null,
