@@ -13,7 +13,7 @@ const { plan } = Astro.props;
         class="mt-3 text-2xl font-bold text-black md:text-3xl">
         {plan.price}
       </p>
-    </div>{plan.bio && <p class="mt-6 text-start leading-relaxed text-slate-600">{plan.bio}</p>}<ul class:list={["grid text-start gap-y-4", plan.bio ? "mt-6" : "mt-8"]}>
+    </div>{plan.bio && <p class="mt-6 text-start leading-relaxed text-slate-600">{plan.bio}</p>}{plan.features.length > 0 && <ul class:list={["grid text-start gap-y-4", plan.bio ? "mt-6" : "mt-8"]}>
       {
         plan.features.map((item) => (
           <li class="flex items-start gap-3 text-gray-800">
@@ -22,7 +22,7 @@ const { plan } = Astro.props;
           </li>
         ))
       }
-    </ul><div class="flex mt-auto pt-8">
+    </ul>}<div class="flex mt-auto pt-8">
       <a
         href={plan.button.link || "#"}
         data-open-form={plan.button.form}

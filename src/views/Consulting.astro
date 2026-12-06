@@ -60,7 +60,7 @@ const programs = progs.map(([title, tag, text, option]) => ({ title, text, optio
             price: m.name,
             popular: false,
             bio: m.bio.join(" "),
-            features: [m.role, ...m.creds],
+            features: [],
             button: { text: `${d.with_} ${first(m)}`, link: "#request", form: "", consultant: m.name },
           }}
         />
