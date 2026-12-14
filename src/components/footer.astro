@@ -18,12 +18,12 @@ const link = "text-[#4A4A4A] hover:text-black";
         <h2 class="font-semibold mb-4">{t.solutions}</h2>
         <ul class="grid gap-2.5">
           {SOLUTION_SLUGS.map((slug) => <li><a class={link} href={href(lang, `solutions/${slug}/`)}>{t.solutionNames[slug]}</a></li>)}
-          <li><a class={link} href={href(lang, "consulting/")}>{t.consulting}</a></li>
         </ul>
       </div>
       <div>
         <h2 class="font-semibold mb-4">{t.company}</h2>
         <ul class="grid gap-2.5">
+          <li><a class={link} href={href(lang, "consulting/")}>{t.consulting}</a></li>
           <li><a class={link} href={href(lang, "#sectors")}>{t.sectors}</a></li>
           <li><a class={link} href={href(lang, "about/")}>{t.about}</a></li>
         </ul>

@@ -8,18 +8,19 @@ import { UI, href, otherLang, SOLUTION_SLUGS, type Lang } from "@/lib/i18n";
 const { lang } = Astro.props as { lang: Lang };
 const t = UI[lang];
 
+// a page with its own request form keeps "contact" on that form instead of the homepage one
+const contactHref = /\/consulting\/$/.test(Astro.url.pathname) ? "#request" : href(lang, "#contact");
+
 const menuitems = [
   {
     title: t.solutions,
     path: "#",
-    children: [
-      ...SOLUTION_SLUGS.map((slug) => ({ title: t.solutionNames[slug], path: href(lang, `solutions/${slug}/`) })),
-      { title: t.consulting, path: href(lang, "consulting/") },
-    ],
+    children: SOLUTION_SLUGS.map((slug) => ({ title: t.solutionNames[slug], path: href(lang, `solutions/${slug}/`) })),
   },
+  { title: t.consulting, path: href(lang, "consulting/") },
   { title: t.sectors, path: href(lang, "#sectors") },
   { title: t.about, path: href(lang, "about/") },
-  { title: t.reach, path: href(lang, "#contact") },
+  { title: t.reach, path: contactHref },
 ];
 ---
 
@@ -54,14 +55,14 @@ const menuitems = [
         </ul>
         <div class="lg:hidden flex items-center mt-3 gap-4">
           <Link href={otherLang(lang, Astro.url.pathname)} style="muted" block size="md">{t.otherName}</Link>
-          <Link href={href(lang, "#contact")} size="md" block>{t.contact}</Link>
+          <Link href={contactHref} size="md" block>{t.contact}</Link>
         </div>
       </MenuItems>
     </Astronav>
     <div>
       <div class="hidden lg:flex items-center gap-4">
         <a href={otherLang(lang, Astro.url.pathname)} hreflang={lang === "ar" ? "en" : "ar"}>{t.other}</a>
-        <Link href={href(lang, "#contact")} size="md">{t.contact}</Link>
+        <Link href={contactHref} size="md">{t.contact}</Link>
       </div>
     </div>
   </header>

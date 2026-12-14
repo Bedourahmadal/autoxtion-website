@@ -84,7 +84,12 @@ if (form && msg) {
     el.addEventListener('click', (e) => {
       e.preventDefault();
       closeMenus();
-      if (consultant && el.dataset.consultant) consultant.value = el.dataset.consultant;
+      if (consultant && el.dataset.consultant) {
+        consultant.value = el.dataset.consultant;
+        // a consultant's button starts a fresh request: drop a type left from an earlier click
+        purpose.value = '';
+        markService();
+      }
       openForm(el.dataset.openForm ?? '');
     }),
   );
@@ -127,16 +132,6 @@ if (form && msg) {
       .finally(() => (btn.disabled = false));
   });
 }
-
-/* consulting page: consultant details on demand */
-document.querySelectorAll<HTMLButtonElement>('[data-more]').forEach((b) =>
-  b.addEventListener('click', () => {
-    const card = b.closest('[data-person]')!;
-    const open = card.toggleAttribute('data-open');
-    b.setAttribute('aria-expanded', String(open));
-    b.textContent = (open ? b.dataset.less : b.dataset.moreLabel) ?? '';
-  }),
-);
 
 /* phones: a request button that stays at hand until the form is on screen */
 const sticky = document.querySelector<HTMLElement>('[data-sticky-cta]');

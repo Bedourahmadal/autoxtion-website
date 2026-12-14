@@ -12,52 +12,38 @@ import data from "@/data/consulting.json";
 
 const { lang } = Astro.props as { lang: Lang };
 const d = data[lang];
-type Item = [string, string, string, string[] | null];
-type Course = [string, string, string[], string, number];
-const items = d.items as Item[];
-const rows = d.courses as Course[];
-const kickers = ["AI SYSTEMS", "AI & XR TECHNOLOGIES"];
+const showPrices = data.show_prices;
+type Item = [string, string, string[] | null];
+type Course = [string, string, string[], string, number, number | null];
 const first = (p: { short?: string; name: string }) => p.short ?? p.name.split(" ")[0];
 
 const arrow = lang === "ar" ? "←" : "→";
-const services = items.map(([title, text, , chips]) => ({ title, text, option: title, chips }));
+const services = (d.items as Item[]).map(([title, text, chips]) => ({ title, text, option: title, chips }));
+const mentoring = (d.mentoring as [string, string, string[]][]).map(([title, text, topics]) => ({ title, text, topics }));
 const toCard = ([title, text, topics, audience, level]: Course) => ({ title, text, topics, audience, level: d.levels[level] });
-const groups = [
-  { heading: d.ai_h, cta: d.prog_cta, status: d.soon, cards: rows.map(toCard) },
-  { heading: d.xr_h, cta: d.prog_cta, status: d.soon, cards: (d.xr_courses as Course[]).map(toCard) },
-  { heading: d.mentor_h, cta: d.mentor_cta, status: undefined, cards: (d.mentoring as [string, string, string[]][]).map(([title, text, topics]) => ({ title, text, topics })) },
-];
+// AI first: it is what most visitors come for
+const tabs = [
+  { id: "ai", label: d.ai_h, rows: d.courses as Course[] },
+  { id: "xr", label: d.xr_h, rows: d.xr_courses as Course[] },
+].map((t) => ({ ...t, cards: t.rows.map(toCard) }));
+// the comparison table: every course with its area, level, audience and price (none yet: announced on opening)
+const compare = tabs.flatMap((t) => t.rows.map(([title, , , audience, level, price]) => ({ title, area: t.label, level: d.levels[level], audience, price })));
+// a short orange line above section headings
+const bar = "block mx-auto w-10 h-1 rounded-full bg-accent mb-5";
 ---
 
 <Layout lang={lang} title={d.title} description={d.desc}>
   <Hero title={d.h1} lead={d.lead} primary={{ text: d.cta, href: "#request" }} />
 
   <Container>
-
     <div class="mt-24 text-center">
+      <span class={bar} aria-hidden="true"></span>
       <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.offer_h}</h2>
     </div>
     <OfferList arrow={arrow} rows={services} />
 
-  </Container>
-
-  <section id="programs" class="hero-dots relative overflow-hidden mt-24 py-20 md:py-24 text-white">
-    <div class="relative max-w-(--breakpoint-xl) mx-auto px-5">
-      <div class="text-center">
-        <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.prog_h}</h2>
-        <p class="text-lg mt-4 text-white/70">{d.prog_lead}</p>
-      </div>
-      {groups.map((g) => (
-        <div class="mt-16">
-          <h3 class="text-2xl lg:text-3xl font-bold text-center">{g.heading}</h3>
-          <ProgramCards cards={g.cards} soon={g.status} cta={g.cta} />
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <Container>
     <div class="mt-24 text-center">
+      <span class={bar} aria-hidden="true"></span>
       <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.team_h}</h2>
       <p class="text-lg mt-4 text-slate-600">{d.team_lead}</p>
     </div>
@@ -65,16 +51,116 @@ const groups = [
       {d.people.map((m, i) => (
         <PricingCard
           plan={{
-            name: `0${i + 1} / ${kickers[i]}`,
+            name: `0${i + 1} / ${m.role}`,
             price: m.name,
             popular: false,
-            bio: m.bio.join(" "),
+            bio: m.bio,
             features: [],
             button: { text: `${d.with_} ${first(m)}`, link: "#request", form: "", consultant: m.name },
           }}
         />
       ))}
     </div>
+  </Container>
+
+  <section id="programs" class="hero-dots relative overflow-hidden mt-24 py-20 md:py-24 text-white">
+    <div class="relative max-w-(--breakpoint-xl) mx-auto px-5">
+      <div class="text-center">
+        <span class={bar} aria-hidden="true"></span>
+        <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.learn_h}</h2>
+        <p class="text-lg mt-4 text-white/70 max-w-2xl mx-auto">{d.learn_lead}</p>
+      </div>
+
+      <div class="mt-16">
+        <h3 class="text-2xl lg:text-3xl font-bold text-center">{d.mentor_h}</h3>
+        <ProgramCards cards={mentoring} status={d.now} open cta={d.mentor_cta} topicsLabel={d.topics_l} />
+      </div>
+
+      <div class="mt-20" data-tabs>
+        <h3 class="text-2xl lg:text-3xl font-bold text-center">{d.courses_h}</h3>
+        <p class="mt-3 text-center text-white/70">{d.courses_lead}</p>
+        <div role="tablist" aria-label={d.tabs_aria} class="mt-8 flex justify-center gap-2">
+          {tabs.map((t, i) => (
+            <button
+              type="button"
+              role="tab"
+              id={`tab-${t.id}`}
+              aria-controls={`panel-${t.id}`}
+              aria-selected={i === 0 ? "true" : "false"}
+              tabindex={i === 0 ? 0 : -1}
+              class="rounded-full border border-white/30 px-5 py-2 font-semibold text-white/80 transition hover:border-accent aria-selected:bg-accent aria-selected:text-black aria-selected:border-accent">
+              {t.label}
+            </button>
+          ))}
+        </div>
+        {tabs.map((t, i) => (
+          <div role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} hidden={i !== 0}>
+            <ProgramCards cards={t.cards} status={d.soon} cta={d.prog_cta} forLabel={d.for_l} topicsLabel={d.topics_l} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Container>
+    <section class="mt-24 mx-auto max-w-5xl" aria-labelledby="compare-h">
+      <div class="text-center">
+        <span class={bar} aria-hidden="true"></span>
+        <h2 id="compare-h" class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.compare_h}</h2>
+        <p class="text-lg mt-4 text-slate-600 max-w-2xl mx-auto">{d.compare_lead}</p>
+      </div>
+      <div class="mt-10 overflow-x-auto rounded-xl border border-[#E2E2E2]">
+        <table class="w-full md:min-w-[40rem] text-start">
+          <thead class="bg-[#F5F5F3] border-b-2 border-accent">
+            <tr>
+              {[d.col_course, d.col_area, d.col_level, d.col_for, ...(showPrices ? [d.col_price] : [])].map((h, i) => <th scope="col" class:list={["px-4 md:px-5 py-3.5 text-start text-sm font-semibold text-gray-800", (i === 1 || i === 3) && "max-md:hidden"]}>{h}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {compare.map((r) => (
+              <tr class="border-t border-[#ECECEA] first:border-t-0">
+                <th scope="row" class="px-4 md:px-5 py-3.5 text-start font-semibold">
+                  <a href="#request" data-open-form={r.title} class="hover:text-accent-ink hover:underline">{r.title}</a>
+                  <span class="md:hidden block mt-1 text-sm font-normal text-slate-500">{r.area} · {r.audience}</span>
+                </th>
+                <td class="max-md:hidden px-5 py-3.5 text-slate-600">{r.area}</td>
+                <td class="px-4 md:px-5 py-3.5 text-slate-600">{r.level}</td>
+                <td class="max-md:hidden px-5 py-3.5 text-slate-600">{r.audience}</td>
+                {showPrices && <td class="px-4 md:px-5 py-3.5">
+                  {r.price ? <span class="font-semibold">{r.price.toLocaleString("en")} {d.currency}</span> : <span class="text-sm text-slate-500"><span class="max-md:hidden">{d.price_tbd}</span><span class="md:hidden">{d.soon}</span></span>}
+                </td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="mt-16 mx-auto max-w-5xl rounded-xl bg-accent-soft border border-accent/30 p-8 md:p-10 flex flex-col md:flex-row md:items-center gap-6 md:justify-between">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold">{d.custom_h}</h2>
+        <p class="mt-2 text-slate-700 max-w-xl">{d.custom_text}</p>
+      </div>
+      <a href="#request" data-open-form={d.custom_option} class="shrink-0 rounded-md bg-black text-white font-semibold px-6 py-3 text-center transition hover:bg-gray-800">{d.custom_cta}</a>
+    </div>
+
+    <section class="mt-24 mx-auto max-w-3xl" aria-labelledby="faq-h">
+      <div class="text-center">
+        <span class={bar} aria-hidden="true"></span>
+        <h2 id="faq-h" class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.faq_h}</h2>
+      </div>
+      <div class="mt-10 divide-y divide-[#E2E2E2] border-y border-[#E2E2E2]">
+        {(d.faq as [string, string][]).map(([q, a]) => (
+          <details class="group py-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-lg [&::-webkit-details-marker]:hidden">
+              {q}
+              <span class="grid place-items-center shrink-0 w-8 h-8 rounded-full border border-accent text-accent-ink transition group-open:rotate-45 group-open:bg-accent group-open:text-black" aria-hidden="true">+</span>
+            </summary>
+            <p class="mt-3 text-slate-600 leading-relaxed">{a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
 
     <div class="grid lg:grid-cols-[1fr_1.3fr] gap-10 lg:gap-16 mx-auto max-w-5xl mt-24 scroll-mt-8" id="request">
       <div>
@@ -85,7 +171,7 @@ const groups = [
           {(d.steps as [string, string][]).map(([h, p], i, all) => (
             <li class="relative flex gap-4 pb-8 last:pb-0">
               {i < all.length - 1 && <span class="absolute start-[1.1875rem] top-10 bottom-0 w-px bg-[#C8C8C8]" aria-hidden="true"></span>}
-              <span class="relative z-10 grid place-items-center shrink-0 w-10 h-10 rounded-full border-2 border-black bg-white font-bold">{i + 1}</span>
+              <span class="relative z-10 grid place-items-center shrink-0 w-10 h-10 rounded-full border-2 border-accent bg-white font-bold">{i + 1}</span>
               <div class="pt-1.5">
                 <p class="font-semibold text-gray-800">{h}</p>
                 <p class="text-slate-500 mt-1">{p}</p>
@@ -97,11 +183,11 @@ const groups = [
       <div>
         <Contactform
           lang={lang}
-          subject="New AI Consultation Request - Autoxtion"
+          subject="New Request - Consulting & Learning - Autoxtion"
           aria={d.aria}
           labels={{ name: d.name, company: d.company, email: d.email, phone: d.phone, purpose: d.type_l, notes: d.notes }}
           choose={d.choose}
-          purposes={[...items.map((x) => x[0]), ...groups.flatMap((g) => g.cards.map((c) => c.title)), d.unsure]}
+          purposes={[...services.map((s) => s.title), ...mentoring.map((c) => c.title), ...tabs.flatMap((t) => t.cards.map((c) => c.title)), d.unsure]}
           send={d.send}
           notesPlaceholder={d.ph}
           notesRequired

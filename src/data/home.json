@@ -78,11 +78,11 @@
       },
       {
         "name": "التدريب والتطوير المهني",
-        "text": "نطور لمراكز التدريب سيناريوهات ومحاكاة مخصصة تحول الحقيبة التدريبية إلى ممارسة عملية، ونقدم لفرقها برامج مهنية في تقنيات الواقع الممتد.",
+        "text": "نطور لمراكز التدريب سيناريوهات ومحاكاة مخصصة تحول الحقيبة التدريبية إلى ممارسة عملية، ونقدم لفرقها دورات وورش عمل في الذكاء الاصطناعي والواقع الممتد.",
         "points": [
           "تحويل الحقائب التدريبية القائمة إلى تجارب تفاعلية",
           "التقييم الآلي وتقارير الأداء",
-          "البرامج المهنية وورش العمل التطبيقية"
+          "دورات وورش عمل في الذكاء الاصطناعي والواقع الممتد"
         ]
       },
       {
@@ -128,7 +128,7 @@
     },
     "consult": {
       "title": "الاستشارات والتعليم",
-      "text": "استشارات في الذكاء الاصطناعي يقدمها مختصون، وبرامج وورش عمل تطبيقية لفريقك في الذكاء الاصطناعي والواقع الممتد.",
+      "text": "استشارات ودورات وإرشاد في الذكاء الاصطناعي والواقع الممتد، يقدمها مختصون.",
       "cta": "اعرف المزيد"
     },
     "about": {
@@ -239,11 +239,11 @@
       },
       {
         "name": "Training & Professional Development",
-        "text": "For training centers, we develop custom scenarios and simulations that turn a training package into hands-on practice, and offer their teams professional XR programs.",
+        "text": "For training centers, we develop custom scenarios and simulations that turn a training package into hands-on practice, and offer their teams courses and workshops in AI and XR.",
         "points": [
           "Converting existing training material into interactive experiences",
           "Automated assessment and performance reports",
-          "Professional programs and hands-on workshops"
+          "Courses and hands-on workshops in AI and XR"
         ]
       },
       {
@@ -289,7 +289,7 @@
     },
     "consult": {
       "title": "Consulting & Learning",
-      "text": "AI consulting from our specialists, plus applied programs and workshops for your team in AI and XR.",
+      "text": "Consulting, courses and mentoring in AI and XR, from our specialists.",
       "cta": "Learn more"
     },
     "about": {

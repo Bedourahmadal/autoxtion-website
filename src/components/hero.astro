@@ -16,7 +16,8 @@ const { eyebrow, title, lead, primary, secondary, tags = [] } = Astro.props;
 
 <section class="hero-dots relative overflow-hidden text-white" data-hero>
   <div class="relative max-w-(--breakpoint-xl) mx-auto px-5 py-20 md:py-24 xl:py-32 text-center">
-    {eyebrow && <p class="text-sm font-semibold tracking-wide text-white/60">{eyebrow}</p>}
+    <span class="block mx-auto w-12 h-1 rounded-full bg-accent" aria-hidden="true"></span>
+    {eyebrow && <p class="mt-4 text-sm font-semibold tracking-wide text-white/60">{eyebrow}</p>}
     <h1 class="mt-4 text-5xl lg:text-6xl xl:text-7xl font-bold lg:tracking-tight xl:tracking-tighter">
       {title}
     </h1>

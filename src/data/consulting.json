@@ -1,7 +1,7 @@
 {
   "ar": {
     "title": "الاستشارات والتعليم | AUTOXTION",
-    "desc": "استكشف استشارات AUTOXTION في الذكاء الاصطناعي، من تقييم الجاهزية وتدريب الفرق إلى التخطيط للمشاريع وتقديم التوجيه المتخصص.",
+    "desc": "استشارات ودورات وإرشاد في الذكاء الاصطناعي والواقع الممتد: تقييم الجاهزية، وتدريب الفرق، وخطط المشاريع، وجلسات إرشاد مع مختصين من AUTOXTION.",
     "h1": "الاستشارات والتعليم",
     "lead": "استشارات ودورات وإرشاد في الذكاء الاصطناعي والواقع الممتد.",
     "cta": "اطلب استشارتك",
@@ -9,8 +9,7 @@
     "items": [
       [
         "استشارة متخصصة",
-        "جلسة مع مختص حول سؤال أو تحدٍ محدد، تخرج منها بخطوات واضحة.",
-        "استفسر عن الاستشارة",
+        "جلسة مع مختص في الذكاء الاصطناعي أو الواقع الممتد حول سؤال أو تحدٍ محدد، تخرج منها بخطوات واضحة.",
         [
           "ساعة واحدة",
           "عبر الفيديو",
@@ -20,264 +19,43 @@
       [
         "تقييم جاهزية الذكاء الاصطناعي",
         "نحدد أين يضيف الذكاء الاصطناعي قيمة في عملك.",
-        "اطلب التقييم",
         null
       ],
       [
         "تدريب الفرق على الذكاء الاصطناعي",
         "ورشة عملية لفريقك على أدوات الذكاء الاصطناعي.",
-        "اطلب تدريب فريقك",
         null
       ],
       [
         "خطة تنفيذ مشروع ذكاء اصطناعي",
         "نحوّل فكرتك إلى خطة: النطاق والأدوات والمراحل.",
-        "ناقش مشروعك",
         null
       ]
     ],
-    "prog_h": "الدورات والإرشاد",
-    "prog_lead": "برامج في الذكاء الاصطناعي والواقع الممتد والإرشاد. سجّل اهتمامك ونبلغك عند فتح التسجيل.",
-    "prog_cta": "سجّل اهتمامك",
-    "progs": [
-      [
-        "برامج الذكاء الاصطناعي",
-        "AI",
-        "ورش عمل تطبيقية في الذكاء الاصطناعي وأدواته واستخداماته في العمل.",
-        "برنامج مهني في الذكاء الاصطناعي"
-      ],
-      [
-        "برامج الواقع الممتد",
-        "XR",
-        "ورش عمل تطبيقية في تطوير تجارب الواقع المعزز والافتراضي والمختلط.",
-        "برنامج مهني في الواقع الممتد"
-      ]
-    ],
-    "unsure": "لست متأكدًا بعد",
-    "how_h": "كيف تتم الاستشارة",
-    "more": "عرض التفاصيل",
-    "less": "إخفاء التفاصيل",
-    "steps": [
-      [
-        "أرسل طلبك",
-        "حدد الاستشارة واحتياجك."
-      ],
-      [
-        "نبدأ بالتواصل",
-        "نتفق معك على الموعد والتكلفة."
-      ]
-    ],
-    "form_h": "اطلب استشارتك",
-    "form_lead": "أخبرنا باحتياجك ونتواصل معك.",
-    "aria": "طلب استشارة",
-    "name": "الاسم الكامل",
-    "company": "الجهة أو الشركة",
-    "email": "البريد الإلكتروني",
-    "phone": "رقم الجوال",
-    "cc": "رمز الدولة",
-    "type_l": "نوع الاستشارة",
-    "choose": "اختر…",
-    "notes": "ما الذي تحتاج إلى المساعدة فيه؟",
-    "ph": "صف احتياجك أو التحدي الذي ترغب في مناقشته.",
-    "optional": "(اختياري)",
-    "send": "إرسال الطلب",
-    "ok": "تم إرسال طلبك بنجاح. سنتواصل معك لمناقشة التفاصيل.",
-    "err": "تعذر إرسال طلبك. يرجى المحاولة مرة أخرى.",
     "team_h": "المستشارون",
     "team_lead": "مختصون بخبرة عملية في الذكاء الاصطناعي والواقع الممتد.",
-    "slot_date": "التاريخ المفضل",
-    "slot_time": "الوقت المفضل",
-    "slot_first": "اختر التاريخ أولًا",
-    "slot_choose": "اختر الوقت",
-    "slot_closed": "لا تتوفر مواعيد في هذا اليوم، اختر يومًا آخر",
-    "slot_pick_time": "اختر الوقت المناسب",
-    "slot_note": "مواعيد شروق: من الأحد إلى الخميس من 7 إلى 11 مساءً، والسبت من 12 ظهرًا إلى 11 مساءً. نؤكد الموعد النهائي معك عند التواصل.",
-    "pref": "المستشار المفضل",
-    "no_pref": "بدون تفضيل",
     "with_": "اطلب استشارة مع",
-    "creds_l": "المؤهلات والشهادات",
-    "tags_l": "مجالات الخبرة",
     "people": [
       {
         "name": "شروق الدلبحي",
         "role": "مهندسة أنظمة ذكاء اصطناعي",
-        "lead": true,
-        "bio": [
-          "مهندسة أنظمة ذكاء اصطناعي، حاصلة على درجة الماجستير في الذكاء الاصطناعي، متخصصة في هندسة وتطوير الوكلاء الذكية وحلول النماذج اللغوية الكبيرة والذكاء الاصطناعي متعدد الوسائط. تجمع بين المعرفة الأكاديمية والخبرة التقنية في بناء الأنظمة الذكية، وتقدّم الاستشارات والتدريب والإرشاد المهني في مجال الذكاء الاصطناعي."
-        ],
-        "creds": [
-          "ماجستير في الذكاء الاصطناعي",
-          "NVIDIA-Certified Associate: Generative AI LLMs",
-          "NVIDIA-Certified Associate: Generative AI Multimodal",
-          "Agile Scrum Master"
-        ],
-        "tags": [
-          "أنظمة الوكلاء الذكية",
-          "النماذج اللغوية الكبيرة (LLMs)",
-          "RAG",
-          "الإرشاد المهني"
-        ]
+        "bio": "مهندسة أنظمة ذكاء اصطناعي، حاصلة على درجة الماجستير في الذكاء الاصطناعي، متخصصة في هندسة وتطوير وكلاء الذكاء الاصطناعي وحلول النماذج اللغوية الكبيرة والذكاء الاصطناعي متعدد الوسائط. تجمع بين المعرفة الأكاديمية والخبرة التقنية في بناء الأنظمة الذكية، وتقدّم الاستشارات والتدريب والإرشاد المهني في مجال الذكاء الاصطناعي."
       },
       {
         "name": "بدور العياد",
         "role": "مهندسة تقنيات الواقع الممتد",
-        "bio": [
-          "مهندسة تقنيات الواقع الممتد، حاصلة على درجة الماجستير في الذكاء الاصطناعي، متخصصة في تصميم وتطوير التجارب الغامرة باستخدام تقنيات الواقع المعزز والافتراضي والمختلط. تدمج الذكاء الاصطناعي ورؤية الحاسب في بناء تطبيقات تفاعلية وحلول مبتكرة، تجمع بين التقنيات الغامرة والأنظمة الذكية لتقديم تجارب رقمية متقدمة."
-        ],
-        "creds": [
-          "ماجستير في الذكاء الاصطناعي",
-          "حاصلة على معسكر تدريبي مكثف في تقنيات الواقع الممتد"
-        ],
-        "tags": [
-          "الواقع المختلط (MR)",
-          "الواقع الافتراضي (VR)",
-          "الحوسبة المكانية",
-          "Unity"
-        ]
+        "bio": "مهندسة تقنيات الواقع الممتد، حاصلة على درجة الماجستير في الذكاء الاصطناعي، متخصصة في تصميم وتطوير التجارب الغامرة باستخدام تقنيات الواقع المعزز والافتراضي والمختلط. تدمج الذكاء الاصطناعي ورؤية الحاسب في بناء تطبيقات تفاعلية وحلول مبتكرة، تجمع بين التقنيات الغامرة والأنظمة الذكية لتقديم تجارب رقمية متقدمة."
       }
     ],
-    "req": "هذا الحقل مطلوب",
-    "bad_email": "أدخل بريدًا إلكترونيًا صحيحًا، مثل name@company.com",
-    "pick": "اختر نوع الاستشارة",
-    "soon": "قريبًا",
-    "courses": [
-      [
-        "مدخلك إلى الذكاء الاصطناعي",
-        "افهم الأدوات وابدأ استخدامها في يومك بثقة.",
-        [
-          "مفاهيم أساسية",
-          "كتابة الأوامر",
-          "الاستخدام الآمن"
-        ],
-        "الجميع",
-        0
-      ],
-      [
-        "المعلّم الذكي",
-        "حضّر دروسك وأنشطتك وتقاريرك في وقت أقل.",
-        [
-          "تحضير الدروس",
-          "إعداد الأنشطة والاختبارات",
-          "تقارير الطلاب"
-        ],
-        "المعلمون والمشرفون",
-        0
-      ],
-      [
-        "إنتاج المحتوى المرئي الذكي",
-        "من الفكرة إلى فيديو إعلاني جاهز للنشر.",
-        [
-          "كتابة السيناريو",
-          "توليد المشاهد",
-          "المونتاج والتسليم"
-        ],
-        "المسوقون وصناع المحتوى",
-        0
-      ],
-      [
-        "المساعد الرقمي في عملك",
-        "وكلاء يتولّون مهامك المتكررة ويوفّرون ساعات من أسبوعك.",
-        [
-          "البريد والمواعيد",
-          "أبحاث السوق",
-          "العروض التقديمية"
-        ],
-        "المدراء والمهنيون",
-        1
-      ],
-      [
-        "موارد بشرية أذكى",
-        "أدوات ذكية تعرف سياسات جهتك وقوالبها.",
-        [
-          "التوظيف",
-          "أسئلة الموظفين",
-          "السياسات والنماذج"
-        ],
-        "مختصو الموارد البشرية",
-        1
-      ],
-      [
-        "رائد الأعمال التقني",
-        "ابنِ مشروعك بمفردك، من الفكرة إلى أول عميل.",
-        [
-          "التحقق من الفكرة",
-          "النموذج الأولي",
-          "التسعير والتسويق"
-        ],
-        "رواد الأعمال",
-        1
-      ],
-      [
-        "ابنِ منتجك الذكي",
-        "حوّل فكرتك إلى موقع أو تطبيق منشور.",
-        [
-          "تخطيط المنتج",
-          "البناء بأدوات الذكاء الاصطناعي",
-          "النشر"
-        ],
-        "المطورون وأصحاب المنتجات",
-        2
-      ],
-      [
-        "نمو المنتجات الرقمية",
-        "راقب منتجك وطوّره ووسّع استخدامه.",
-        [
-          "مراقبة الأداء",
-          "ضبط التكلفة",
-          "التوسّع"
-        ],
-        "أصحاب المنتجات المنشورة",
-        2
-      ],
-      [
-        "هندسة الأنظمة متعددة الوكلاء",
-        "صمّم وكلاء يعملون معًا وجهّزهم للاستخدام الفعلي.",
-        [
-          "تصميم الوكلاء",
-          "ربط الأدوات",
-          "الاختبار والتشغيل"
-        ],
-        "المطورون",
-        2
-      ]
-    ],
-    "levels": [
-      "مبتدئ",
-      "متوسط",
-      "محترف"
-    ],
-    "ai_h": "الذكاء الاصطناعي",
-    "xr_h": "الواقع الممتد",
+    "learn_h": "الإرشاد والدورات",
+    "learn_lead": "جلسات إرشاد متاحة الآن، ودورات تطبيقية في الذكاء الاصطناعي والواقع الممتد يفتح التسجيل فيها قريبًا.",
     "mentor_h": "الإرشاد",
+    "now": "متاح الآن",
     "mentor_cta": "اطلب إرشادًا",
-    "xr_courses": [
-      [
-        "أساسيات الواقع الممتد",
-        "تعرّف على الواقع المعزز والافتراضي والمختلط وابنِ أول تجربة.",
-        [
-          "الفرق بين التقنيات",
-          "أساسيات Unity",
-          "أول تجربة تفاعلية"
-        ],
-        "المبتدئون",
-        0
-      ],
-      [
-        "تطوير الواقع المختلط",
-        "طوّر تجارب تفاعلية على نظارات الواقع المختلط.",
-        [
-          "الحوسبة المكانية",
-          "التفاعل باليدين",
-          "التجربة على النظارة"
-        ],
-        "المطورون",
-        1
-      ]
-    ],
     "mentoring": [
       [
         "الإرشاد المهني",
-        "جلسات تساعدك تحدد مسارك في المجال التقني.",
+        "جلسات تساعدك على تحديد مسارك في المجال التقني.",
         [
           "تحديد المسار",
           "خطة التعلّم",
@@ -302,20 +80,191 @@
           "العرض أمام التحكيم"
         ]
       ]
+    ],
+    "courses_h": "الدورات",
+    "courses_lead": "سجّل اهتمامك بالدورة، ونبلغك عند فتح التسجيل.",
+    "tabs_aria": "مجالات الدورات",
+    "ai_h": "الذكاء الاصطناعي",
+    "xr_h": "الواقع الممتد",
+    "soon": "قريبًا",
+    "prog_cta": "سجّل اهتمامك",
+    "for_l": "لمن",
+    "levels": [
+      "مبتدئ",
+      "متوسط",
+      "محترف"
+    ],
+    "courses": [
+      [
+        "مدخلك إلى الذكاء الاصطناعي",
+        "افهم الأدوات وابدأ استخدامها في يومك بثقة.",
+        [
+          "مفاهيم أساسية",
+          "كتابة الأوامر",
+          "الاستخدام الآمن"
+        ],
+        "الجميع",
+        0,
+        149
+      ],
+      [
+        "المعلّم الذكي",
+        "حضّر دروسك وأنشطتك وتقاريرك في وقت أقل.",
+        [
+          "تحضير الدروس",
+          "إعداد الأنشطة والاختبارات",
+          "تقارير الطلاب"
+        ],
+        "المعلمون والمشرفون",
+        0,
+        449
+      ],
+      [
+        "إنتاج المحتوى المرئي الذكي",
+        "من الفكرة إلى فيديو إعلاني جاهز للنشر.",
+        [
+          "كتابة السيناريو",
+          "توليد المشاهد",
+          "المونتاج والتسليم"
+        ],
+        "المسوقون وصناع المحتوى",
+        0,
+        549
+      ],
+      [
+        "الذكاء الاصطناعي في عملك",
+        "وكلاء يعرفون ملفاتك وقوالبك ويتولّون مهامك المتكررة، ومعها مسار تطبيقي للموارد البشرية.",
+        [
+          "البريد والمواعيد والتقارير",
+          "أبحاث السوق والعروض التقديمية",
+          "مسار الموارد البشرية: التوظيف والسياسات"
+        ],
+        "المديرون والمهنيون ومختصو الموارد البشرية",
+        1,
+        649
+      ],
+      [
+        "ابنِ مشروعك التقني",
+        "من التحقق من الفكرة إلى منتج منشور، ثم تسعيره وتطويره بعد النشر.",
+        [
+          "التحقق من الفكرة",
+          "البناء والنشر بأدوات الذكاء الاصطناعي",
+          "التسعير والتطوير بعد النشر"
+        ],
+        "رواد الأعمال وأصحاب المنتجات",
+        1,
+        749
+      ],
+      [
+        "هندسة الأنظمة متعددة الوكلاء",
+        "صمّم وكلاء يعملون معًا وجهّزهم للاستخدام الفعلي.",
+        [
+          "تصميم الوكلاء",
+          "ربط الأدوات",
+          "الاختبار والتشغيل"
+        ],
+        "المطورون",
+        2,
+        899
+      ]
+    ],
+    "xr_courses": [
+      [
+        "تطوير تجارب الواقع الممتد",
+        "من أساسيات الواقع المعزز والافتراضي والمختلط إلى تجربة تفاعلية تعمل على نظارة الواقع المختلط.",
+        [
+          "الفرق بين التقنيات وأساسيات Unity",
+          "التفاعل باليدين والحوسبة المكانية",
+          "التجربة على النظارة"
+        ],
+        "المبتدئون والمطورون",
+        0,
+        799
+      ]
+    ],
+    "unsure": "لست متأكدًا بعد",
+    "form_h": "قدّم طلبك",
+    "form_lead": "أخبرنا باحتياجك ونتواصل معك.",
+    "how_h": "كيف يتم الطلب",
+    "steps": [
+      [
+        "أرسل طلبك",
+        "اختر الاستشارة أو الإرشاد أو الدورة، وأخبرنا باحتياجك."
+      ],
+      [
+        "نتواصل معك",
+        "للاستشارات والإرشاد نتفق معك على الموعد والتكلفة، وللدورات نبلغك عند فتح التسجيل."
+      ]
+    ],
+    "aria": "نموذج الطلب",
+    "name": "الاسم الكامل",
+    "company": "الجهة أو الشركة",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الجوال",
+    "type_l": "نوع الطلب",
+    "choose": "اختر…",
+    "notes": "ما الذي تحتاج إلى المساعدة فيه؟",
+    "ph": "صف احتياجك أو التحدي الذي ترغب في مناقشته.",
+    "pref": "المستشار المفضل",
+    "no_pref": "بدون تفضيل",
+    "send": "إرسال الطلب",
+    "ok": "وصل طلبك. سنتواصل معك قريبًا، وإذا سجّلت اهتمامك بدورة نبلغك عند فتح التسجيل.",
+    "err": "تعذر إرسال طلبك. يرجى المحاولة مرة أخرى.",
+    "req": "هذا الحقل مطلوب",
+    "pick": "اختر من القائمة",
+    "topics_l": "ما ستتعلمه",
+    "compare_h": "كيف تختار دورتك",
+    "compare_lead": "الدورات تختلف في المجال والمستوى والفئة التي تستهدفها. هذه المقارنة تختصر عليك الاختيار.",
+    "col_course": "الدورة",
+    "col_area": "المجال",
+    "col_level": "المستوى",
+    "col_for": "لمن",
+    "col_price": "السعر",
+    "currency": "ريال",
+    "price_tbd": "يُعلن عند فتح التسجيل",
+    "custom_h": "تحتاج تدريبًا مخصصًا لفريقك؟",
+    "custom_text": "نصمم ورشًا عملية تناسب طبيعة عمل جهتك وأدواتها، وتغطي حالات الاستخدام الخاصة بكم.",
+    "custom_cta": "اطلب تدريب فريقك",
+    "custom_option": "تدريب الفرق على الذكاء الاصطناعي",
+    "faq_h": "أسئلة قبل أن تختار",
+    "faq": [
+      [
+        "بأي دورة أبدأ؟",
+        "إذا كنت جديدًا على الذكاء الاصطناعي، ابدأ بدورة «مدخلك إلى الذكاء الاصطناعي». وإذا كان لك هدف محدد، اختر من جدول المقارنة الدورة التي تناسب عملك ومستواك."
+      ],
+      [
+        "هل أحتاج خلفية تقنية؟",
+        "لا تحتاجها في دورات المستوى المبتدئ. دورات المستوى المحترف موجهة للمطورين ولمن لديه خبرة تقنية."
+      ],
+      [
+        "متى يفتح التسجيل في الدورات؟",
+        "الدورات قريبًا. سجّل اهتمامك بالدورة التي تناسبك، ونبلغك عند فتح التسجيل وإعلان السعر."
+      ],
+      [
+        "كيف تتم الاستشارة؟",
+        "الاستشارة المتخصصة جلسة مدتها ساعة عبر الفيديو مع مختص. ترسل طلبك، ثم نتواصل معك لنتفق على الموعد والتكلفة."
+      ],
+      [
+        "ما الفرق بين الاستشارة والإرشاد؟",
+        "الاستشارة تركز على سؤال أو تحدٍ محدد في عملك. الإرشاد متابعة لك أو لمشروعك: مسارك المهني، أو مشروعك من الفكرة إلى النموذج الأولي، أو فريقك في هاكاثون."
+      ],
+      [
+        "هل تقدمون تدريبًا مخصصًا للجهات؟",
+        "نعم، نقدم ورشًا عملية لفريقك على أدوات الذكاء الاصطناعي، نصممها حسب طبيعة عملكم. اطلبها من النموذج واختر «تدريب الفرق على الذكاء الاصطناعي»."
+      ]
     ]
   },
   "en": {
     "title": "Consulting & Learning | AUTOXTION",
-    "desc": "Explore AUTOXTION's AI consulting services, including readiness assessments, team training, expert guidance, and AI project planning.",
+    "desc": "Consulting, courses and mentoring in AI and extended reality: readiness assessments, team training, project plans and mentoring sessions with AUTOXTION specialists.",
     "h1": "Consulting & Learning",
     "lead": "Consulting, courses and mentoring in AI and extended reality.",
     "cta": "Request a Consultation",
     "offer_h": "Choose Your Consultation",
     "items": [
       [
-        "One-Hour Advisory Session",
-        "A session with a specialist on a specific question or challenge, ending with clear next steps.",
-        "Request a Session",
+        "Specialist Consultation",
+        "A session with an AI or XR specialist on a specific question or challenge, ending with clear next steps.",
         [
           "One hour",
           "Video call",
@@ -325,262 +274,41 @@
       [
         "AI Readiness Assessment",
         "We find where AI adds value in your work.",
-        "Request an Assessment",
         null
       ],
       [
         "AI Team Training",
         "A hands-on workshop on AI tools for your team.",
-        "Request Team Training",
         null
       ],
       [
         "AI Project Implementation Plan",
         "We turn your idea into a plan: scope, tools and phases.",
-        "Discuss Your Project",
         null
       ]
     ],
-    "prog_h": "Courses & Mentoring",
-    "prog_lead": "Programmes in AI, extended reality and mentoring. Register your interest and we will tell you when enrolment opens.",
-    "prog_cta": "Register interest",
-    "progs": [
-      [
-        "AI Programs",
-        "AI",
-        "Hands-on workshops in AI, its tools and how to use them at work.",
-        "Professional program in AI"
-      ],
-      [
-        "XR Programs",
-        "XR",
-        "Hands-on workshops in building AR, VR and mixed-reality experiences.",
-        "Professional program in XR"
-      ]
-    ],
-    "unsure": "Not Sure Yet",
-    "how_h": "How It Works",
-    "more": "Show details",
-    "less": "Hide details",
-    "steps": [
-      [
-        "Send Your Request",
-        "Choose a consultation and tell us what you need."
-      ],
-      [
-        "We Get in Touch",
-        "We'll agree the time and cost with you."
-      ]
-    ],
-    "form_h": "Request a Consultation",
-    "form_lead": "Tell us what you need and we'll get in touch.",
-    "aria": "Consultation request",
-    "name": "Full Name",
-    "company": "Organization",
-    "email": "Email Address",
-    "phone": "Mobile Number",
-    "cc": "Country code",
-    "type_l": "Consultation Type",
-    "choose": "Choose…",
-    "notes": "What do you need help with?",
-    "ph": "Briefly describe your needs or the challenge you'd like to discuss.",
-    "optional": "(optional)",
-    "send": "Submit Request",
-    "ok": "Your request has been submitted successfully. We'll contact you to discuss the details.",
-    "err": "We couldn't submit your request. Please try again.",
     "team_h": "Our Consultants",
     "team_lead": "Specialists with hands-on experience in AI and extended reality.",
-    "slot_date": "Preferred date",
-    "slot_time": "Preferred time",
-    "slot_first": "Choose a date first",
-    "slot_choose": "Choose a time",
-    "slot_closed": "No times are available on this day. Please choose another day.",
-    "slot_pick_time": "Choose a suitable time",
-    "slot_note": "Shrouq's hours: Sunday to Thursday, 7 to 11 pm, and Saturday, 12 noon to 11 pm. We'll confirm the final time with you when we get in touch.",
-    "pref": "Preferred consultant",
-    "no_pref": "No preference",
-    "with_": "Request a consultation with",
-    "creds_l": "Qualifications and certifications",
-    "tags_l": "Areas of expertise",
+    "with_": "Request a Consultation with",
     "people": [
       {
         "name": "Shrouq Aldalbahi",
         "short": "Shrouq",
         "role": "AI Systems Engineer",
-        "lead": true,
-        "bio": [
-          "An AI systems engineer with a master’s degree in Artificial Intelligence, specializing in the engineering and development of AI agents, large language model solutions and multimodal AI. She combines academic knowledge with technical experience in building intelligent systems, and offers consulting, training and career guidance in AI."
-        ],
-        "creds": [
-          "Master's degree in Artificial Intelligence",
-          "NVIDIA-Certified Associate: Generative AI LLMs",
-          "NVIDIA-Certified Associate: Generative AI Multimodal",
-          "Agile Scrum Master"
-        ],
-        "tags": [
-          "Agentic AI systems",
-          "Large language models (LLMs)",
-          "RAG",
-          "Career guidance"
-        ]
+        "bio": "An AI systems engineer with a master’s degree in Artificial Intelligence, specializing in the engineering and development of AI agents, large language model solutions and multimodal AI. She combines academic knowledge with technical experience in building intelligent systems, and offers consulting, training and career mentoring in AI."
       },
       {
         "name": "Bedour Alayyad",
         "short": "Bedour",
         "role": "Extended Reality (XR) Engineer",
-        "bio": [
-          "An extended reality (XR) engineer with a master’s degree in Artificial Intelligence, specializing in designing and developing immersive experiences with augmented, virtual and mixed reality. She integrates AI and computer vision into interactive applications and innovative solutions that combine immersive technologies with intelligent systems to deliver advanced digital experiences."
-        ],
-        "creds": [
-          "Master's degree in Artificial Intelligence",
-          "Completed an intensive bootcamp in extended reality (XR) technologies"
-        ],
-        "tags": [
-          "Mixed reality (MR)",
-          "Virtual reality (VR)",
-          "Spatial computing",
-          "Unity"
-        ]
+        "bio": "An extended reality (XR) engineer with a master’s degree in Artificial Intelligence, specializing in designing and developing immersive experiences with augmented, virtual and mixed reality. She integrates AI and computer vision into interactive applications and innovative solutions that combine immersive technologies with intelligent systems to deliver advanced digital experiences."
       }
     ],
-    "req": "This field is required",
-    "bad_email": "Enter a valid email address, such as name@company.com",
-    "pick": "Choose a consultation type",
-    "soon": "Coming soon",
-    "courses": [
-      [
-        "Your Way into AI",
-        "Understand the tools and use them daily with confidence.",
-        [
-          "Core concepts",
-          "Prompt writing",
-          "Safe use"
-        ],
-        "Everyone",
-        0
-      ],
-      [
-        "The Smart Teacher",
-        "Prepare lessons, activities and reports in less time.",
-        [
-          "Lesson planning",
-          "Activities and tests",
-          "Student reports"
-        ],
-        "Teachers and supervisors",
-        0
-      ],
-      [
-        "Smart Visual Content",
-        "From an idea to an ad video ready to publish.",
-        [
-          "Scriptwriting",
-          "Generating scenes",
-          "Editing and delivery"
-        ],
-        "Marketers and creators",
-        0
-      ],
-      [
-        "A Digital Assistant at Work",
-        "Agents that take on repetitive tasks and save hours each week.",
-        [
-          "Email and calendar",
-          "Market research",
-          "Presentations"
-        ],
-        "Managers and professionals",
-        1
-      ],
-      [
-        "Smarter HR",
-        "Smart tools that know your policies and templates.",
-        [
-          "Hiring",
-          "Employee questions",
-          "Policies and forms"
-        ],
-        "HR specialists",
-        1
-      ],
-      [
-        "The Tech Entrepreneur",
-        "Build your venture on your own, from idea to first customer.",
-        [
-          "Validating the idea",
-          "Prototype",
-          "Pricing and marketing"
-        ],
-        "Entrepreneurs",
-        1
-      ],
-      [
-        "Build Your Smart Product",
-        "Turn your idea into a published website or app.",
-        [
-          "Product planning",
-          "Building with AI tools",
-          "Publishing"
-        ],
-        "Developers and product owners",
-        2
-      ],
-      [
-        "Growing Digital Products",
-        "Monitor your product, improve it and grow its use.",
-        [
-          "Performance monitoring",
-          "Cost control",
-          "Scaling"
-        ],
-        "Owners of live products",
-        2
-      ],
-      [
-        "Multi-Agent Systems Engineering",
-        "Design agents that work together and get them ready for real use.",
-        [
-          "Agent design",
-          "Connecting tools",
-          "Testing and operation"
-        ],
-        "Developers",
-        2
-      ]
-    ],
-    "levels": [
-      "Beginner",
-      "Intermediate",
-      "Professional"
-    ],
-    "ai_h": "Artificial Intelligence",
-    "xr_h": "Extended Reality",
+    "learn_h": "Mentoring & Courses",
+    "learn_lead": "Mentoring sessions available now, and applied courses in AI and extended reality opening for registration soon.",
     "mentor_h": "Mentoring",
-    "mentor_cta": "Request mentoring",
-    "xr_courses": [
-      [
-        "Extended Reality Foundations",
-        "Learn AR, VR and MR and build your first experience.",
-        [
-          "How they differ",
-          "Unity basics",
-          "First interactive experience"
-        ],
-        "Beginners",
-        0
-      ],
-      [
-        "Mixed Reality Development",
-        "Build interactive experiences for mixed reality headsets.",
-        [
-          "Spatial computing",
-          "Hand interaction",
-          "Testing on headset"
-        ],
-        "Developers",
-        1
-      ]
-    ],
+    "now": "Available Now",
+    "mentor_cta": "Request Mentoring",
     "mentoring": [
       [
         "Career Mentoring",
@@ -609,6 +337,179 @@
           "Pitching to judges"
         ]
       ]
+    ],
+    "courses_h": "Courses",
+    "courses_lead": "Register your interest in a course and we will let you know when registration opens.",
+    "tabs_aria": "Course areas",
+    "ai_h": "Artificial Intelligence",
+    "xr_h": "Extended Reality",
+    "soon": "Coming Soon",
+    "prog_cta": "Register Interest",
+    "for_l": "For",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Professional"
+    ],
+    "courses": [
+      [
+        "Your Way into AI",
+        "Understand the tools and use them daily with confidence.",
+        [
+          "Core concepts",
+          "Prompt writing",
+          "Safe use"
+        ],
+        "Everyone",
+        0,
+        149
+      ],
+      [
+        "The Smart Teacher",
+        "Prepare lessons, activities and reports in less time.",
+        [
+          "Lesson planning",
+          "Activities and tests",
+          "Student reports"
+        ],
+        "Teachers and supervisors",
+        0,
+        449
+      ],
+      [
+        "Smart Visual Content",
+        "From an idea to an ad video ready to publish.",
+        [
+          "Scriptwriting",
+          "Generating scenes",
+          "Editing and delivery"
+        ],
+        "Marketers and creators",
+        0,
+        549
+      ],
+      [
+        "AI at Work",
+        "Agents that know your files and templates and take on your repetitive tasks, with an applied HR track.",
+        [
+          "Email, calendar and reports",
+          "Market research and presentations",
+          "HR track: hiring and policies"
+        ],
+        "Managers, professionals and HR specialists",
+        1,
+        649
+      ],
+      [
+        "Build Your Tech Venture",
+        "From validating the idea to a published product, then pricing it and improving it after launch.",
+        [
+          "Validating the idea",
+          "Building and publishing with AI tools",
+          "Pricing and post-launch growth"
+        ],
+        "Entrepreneurs and product owners",
+        1,
+        749
+      ],
+      [
+        "Multi-Agent Systems Engineering",
+        "Design agents that work together and get them ready for real use.",
+        [
+          "Agent design",
+          "Connecting tools",
+          "Testing and operation"
+        ],
+        "Developers",
+        2,
+        899
+      ]
+    ],
+    "xr_courses": [
+      [
+        "Building XR Experiences",
+        "From AR, VR and MR basics to an interactive experience running on a mixed reality headset.",
+        [
+          "How they differ and Unity basics",
+          "Hand interaction and spatial computing",
+          "Testing on headset"
+        ],
+        "Beginners and developers",
+        0,
+        799
+      ]
+    ],
+    "unsure": "Not Sure Yet",
+    "form_h": "Submit Your Request",
+    "form_lead": "Tell us what you need and we'll get in touch.",
+    "how_h": "How It Works",
+    "steps": [
+      [
+        "Send Your Request",
+        "Choose a consultation, mentoring or a course, and tell us what you need."
+      ],
+      [
+        "We Get in Touch",
+        "For consultations and mentoring, we agree the time and cost with you. For courses, we let you know when registration opens."
+      ]
+    ],
+    "aria": "Request form",
+    "name": "Full Name",
+    "company": "Organization",
+    "email": "Email Address",
+    "phone": "Mobile Number",
+    "type_l": "Request Type",
+    "choose": "Choose…",
+    "notes": "What do you need help with?",
+    "ph": "Briefly describe your needs or the challenge you'd like to discuss.",
+    "pref": "Preferred consultant",
+    "no_pref": "No preference",
+    "send": "Submit Request",
+    "ok": "Your request has been received. We'll be in touch shortly, and if you registered interest in a course, we'll let you know when registration opens.",
+    "err": "We couldn't submit your request. Please try again.",
+    "req": "This field is required",
+    "pick": "Choose from the list",
+    "topics_l": "What you'll learn",
+    "compare_h": "How to Choose Your Course",
+    "compare_lead": "Courses differ in area, level and who they are for. This comparison makes the choice easier.",
+    "col_course": "Course",
+    "col_area": "Area",
+    "col_level": "Level",
+    "col_for": "For",
+    "col_price": "Price",
+    "currency": "SAR",
+    "price_tbd": "Announced when registration opens",
+    "custom_h": "Need Training Built for Your Team?",
+    "custom_text": "We design hands-on workshops around your organization's work and tools, covering your own use cases.",
+    "custom_cta": "Request Team Training",
+    "custom_option": "AI Team Training",
+    "faq_h": "Questions Before You Choose",
+    "faq": [
+      [
+        "Which course should I start with?",
+        "If you are new to AI, start with \"Your Way into AI\". If you have a specific goal, use the comparison table to pick the course that fits your work and level."
+      ],
+      [
+        "Do I need a technical background?",
+        "Not for beginner courses. Professional-level courses are meant for developers and people with technical experience."
+      ],
+      [
+        "When does registration open?",
+        "Courses are coming soon. Register your interest in the course that suits you, and we will let you know when registration opens and the price is announced."
+      ],
+      [
+        "How does a consultation work?",
+        "A specialist consultation is a one-hour video session with a specialist. You send your request, then we get in touch to agree the time and cost."
+      ],
+      [
+        "What is the difference between consulting and mentoring?",
+        "A consultation focuses on a specific question or challenge in your work. Mentoring follows you or your project: your career path, your project from idea to prototype, or your team at a hackathon."
+      ],
+      [
+        "Do you offer custom training for organizations?",
+        "Yes. We run hands-on workshops on AI tools for your team, designed around how you work. Request one from the form and choose \"AI Team Training\"."
+      ]
     ]
-  }
+  },
+  "show_prices": false
 }
