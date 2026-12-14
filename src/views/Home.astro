@@ -1,16 +1,15 @@
 ---
-import Container from "@/components/container.astro";
 import ContactSection from "@/components/contactsection.astro";
 import Hero from "@/components/hero.astro";
 import SolutionCards from "@/components/solutioncards.astro";
 import SectorTabs from "@/components/sectortabs.astro";
-import Link from "@/components/ui/link.astro";
 import Layout from "@/layouts/Layout.astro";
 import { href, type Lang } from "@/lib/i18n";
 import data from "@/data/home.json";
 
 const { lang } = Astro.props as { lang: Lang };
 const d = data[lang];
+const o = d.offer;
 const arrow = lang === "ar" ? "←" : "→";
 ---
 
@@ -24,25 +23,50 @@ const arrow = lang === "ar" ? "←" : "→";
     tags={d.stack.core}
   />
 
-  <SolutionCards
-    id="solutions"
-    title={d.solutions_title}
-    arrow={arrow}
-    cards={d.solutions.map((s) => ({ href: href(lang, `solutions/${s.slug}/`), image: s.image, alt: s.alt, title: s.title, text: s.text, more: s.more }))}
-  />
-
-  <Container>
-    <div class="mt-16 grid md:grid-cols-[1fr_auto] gap-6 items-center bg-white border border-[#E2E2E2] border-s-[3px] border-s-black rounded-xl p-8 md:p-10">
-      <div>
-        <h2 class="text-2xl font-bold">{d.consult.title}</h2>
-        <p class="mt-2 text-slate-600 leading-relaxed">{d.consult.text}</p>
+  <!-- what we offer: the AI track first (solutions, then consulting and learning), then the immersive solutions -->
+  <section id="solutions" class="bg-[#F5F5F5] py-20 scroll-mt-8">
+    <div class="max-w-(--breakpoint-xl) mx-auto px-5">
+      <div class="text-center">
+        <span class="block mx-auto w-10 h-1 rounded-full bg-accent mb-5" aria-hidden="true"></span>
+        <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{o.title}</h2>
+        <p class="text-lg mt-4 text-slate-600 max-w-2xl mx-auto">{o.lead}</p>
       </div>
-      <Link href={href(lang, "consulting/")}>{d.consult.cta}</Link>
+
+      <div class="hero-dots relative overflow-hidden mt-12 rounded-xl text-white p-8 md:p-12">
+        <div class="relative grid lg:grid-cols-[1.4fr_1fr] gap-8 lg:gap-12">
+          <div>
+            <p class="text-sm font-semibold text-accent">{o.ai_label}</p>
+            <h3 class="mt-2 text-3xl lg:text-4xl font-bold">{o.ai_title}</h3>
+            <p class="mt-3 text-white/70 text-lg">{o.ai_text}</p>
+            <ul class="mt-5 grid gap-2 list-disc ps-5 marker:text-accent text-white/85">
+              {o.ai_points.map((p) => <li>{p}</li>)}
+            </ul>
+            <a href={href(lang, "solutions/ai-solutions/")} class="inline-flex items-center gap-1.5 mt-7 rounded-md bg-white text-black font-semibold px-5 py-3 transition hover:bg-accent">
+              {o.ai_cta} <span aria-hidden="true">{arrow}</span>
+            </a>
+          </div>
+          <div class="flex flex-col rounded-xl border border-white/15 bg-white/5 p-6 md:p-8">
+            <h3 class="text-2xl font-bold">{o.learn_title}</h3>
+            <p class="mt-3 text-white/70 leading-relaxed">{o.learn_text}</p>
+            <a href={href(lang, "consulting/")} class="mt-auto pt-6 font-semibold inline-flex items-center gap-1.5 hover:text-accent">
+              {o.learn_cta} <span aria-hidden="true">{arrow}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-16 text-center">
+        <h3 class="text-2xl lg:text-3xl font-bold">{o.xr_label}</h3>
+        <p class="mt-3 text-slate-600">{o.xr_lead}</p>
+      </div>
+      <SolutionCards
+        arrow={arrow}
+        cards={d.solutions.map((s) => ({ href: href(lang, `solutions/${s.slug}/`), image: s.image, alt: s.alt, title: s.title, text: s.text, more: s.more }))}
+      />
     </div>
-  </Container>
+  </section>
 
   <SectorTabs id="sectors" title={d.sectors_title} lead={d.sectors_lead} imageAlt={d.sectors_image_alt} sectors={d.sectors} />
-
 
   <ContactSection
     lang={lang}

@@ -1,23 +1,14 @@
 {
   "ar": {
-    "title": "AUTOXTION — تجارب غامرة ذكية",
-    "description": "نصمم ونطور تجارب غامرة ذكية بتقنيات الواقع الممتد والذكاء الاصطناعي للتدريب والتعلم والتفاعل: للصناعة والطاقة، والتدريب، والتعليم، والثقافة والتراث.",
+    "title": "الذكاء الاصطناعي والتجارب الغامرة | AUTOXTION",
+    "description": "AUTOXTION شركة سعودية تبني حلول الذكاء الاصطناعي للجهات، وتطور تجارب غامرة بالواقع الممتد للتدريب والتعلم، وتقدم الاستشارات والدورات في المجالين.",
     "hero": {
-      "eyebrow": "تجارب غامرة ذكية",
-      "h1": "نحول المعرفة إلى تجربة",
-      "lead": "نصمم ونطور تجارب غامرة ذكية تجمع بين تقنيات الواقع الممتد والذكاء الاصطناعي، لدعم التدريب والتعلم والتفاعل.",
+      "eyebrow": "الذكاء الاصطناعي والتجارب الغامرة",
+      "h1": "نحوّل المعرفة إلى عمل وتجربة",
+      "lead": "نبني حلول ذكاء اصطناعي تنجز العمل داخل جهتك، ونطور تجارب غامرة بالواقع الممتد للتدريب والتعلم، ونقدم الاستشارات والتعليم لفرقكم.",
       "cta": "تواصل معنا",
-      "cta2": "استكشف حلولنا"
+      "cta2": "استكشف ما نقدمه"
     },
-    "ready": {
-      "title": "نحو جاهزية تبنى بالممارسة",
-      "text": "نطور بيئات تدريب ومحاكاة غامرة تحول الإجراءات والسيناريوهات إلى ممارسة تطبيقية، مع إمكانات لقياس الأداء وتوثيق نتائج التدريب.",
-      "cta": "اطلب جلسة عرض · 30 دقيقة",
-      "cta_purpose": "جلسة عرض لمشروع",
-      "image": "feature-train",
-      "alt": "متدرب يرتدي نظارة الواقع الافتراضي يتمرن على إغلاق صمام في منشأة محاكاة، ومدرب يتابع أداءه على جهاز لوحي"
-    },
-    "solutions_title": "حلولنا",
     "solutions": [
       {
         "slug": "training-simulation",
@@ -45,60 +36,64 @@
       }
     ],
     "sectors_title": "القطاعات",
-    "sectors_lead": "حلول قابلة للتكيف مع متطلبات القطاعات المختلفة.",
+    "sectors_lead": "الذكاء الاصطناعي والواقع الممتد، مطبّقان على احتياج كل قطاع.",
     "sectors_image_alt": "مشهد يجمع قطاعات AUTOXTION: منشأة صناعية، وتدريب على الطوارئ، وقاعة تعليمية، وموقع تراثي",
     "sectors": [
       {
-        "name": "الصناعة والطاقة",
-        "text": "تدريب على الإجراءات التشغيلية والسلامة والاستجابة للطوارئ، مبني على الاشتراطات النظامية المحلية، داخل محاكاة للموقع نفسه، دون تعريض الأفراد أو المعدات للخطر، مع تقييم موثق لأداء كل متدرب.",
+        "name": "الجهات الحكومية والشركات",
+        "text": "حلول ذكاء اصطناعي تعمل على بيانات الجهة وأنظمتها، واستشارات تحدد أين يضيف الذكاء الاصطناعي قيمة واضحة.",
         "points": [
-          "تشغيل المعدات والإجراءات التشغيلية",
-          "سيناريوهات السلامة والطوارئ، مبنية على الاشتراطات النظامية المحلية",
-          "التقييم الآلي وتقارير الأداء"
+          "وكلاء ومساعد معرفي من ملفات الجهة",
+          "أتمتة الإجراءات المتكررة",
+          "تقييم جاهزية الذكاء الاصطناعي وتدريب الفرق"
         ]
       },
       {
-        "name": "الأمن والسلامة",
-        "text": "التدريب على السلامة والاستجابة للطوارئ وفق الاشتراطات النظامية المحلية، في بيئة تحاكي موقع العمل، دون تعريض الأفراد أو المعدات للخطر.",
+        "name": "الصناعة والطاقة والسلامة",
+        "text": "تدريب على الإجراءات التشغيلية والسلامة والاستجابة للطوارئ داخل محاكاة للموقع، مبني على الاشتراطات النظامية المحلية، دون تعريض الأفراد أو المعدات للخطر.",
         "points": [
+          "تشغيل المعدات والإجراءات التشغيلية",
           "سيناريوهات السلامة والطوارئ",
-          "تسجيل كل قرار وتوقيته، وتحويله إلى تقرير واضح للمشرف",
-          "تحويل الحقائب التدريبية القائمة إلى تجارب تفاعلية"
+          "تقييم موثق لأداء كل متدرب",
+          "مساعد ذكي من الأدلة والإجراءات التشغيلية"
         ]
       },
       {
         "name": "التعليم",
-        "text": "للمدارس والجامعات والجهات التعليمية: تجارب تعلم غامرة تكمل المنهج، وتستخدم داخل الفصل والمختبر، ويمكن للطالب الوصول إليها من جواله.",
+        "text": "للمدارس والجامعات والجهات التعليمية: تجارب تعلم غامرة تكمل المنهج، وتدريب للمعلمين على أدوات الذكاء الاصطناعي.",
         "points": [
-          "دروس غامرة مبنية على المنهج",
-          "مختبرات ومحاكاة افتراضية آمنة",
-          "نماذج ثلاثية الأبعاد تستكشف من كل زاوية",
-          "تجارب واقع معزز داخل الفصل ومن الجوال"
+          "دروس غامرة ومختبرات افتراضية مبنية على المنهج",
+          "نماذج ثلاثية الأبعاد وواقع معزز من جوال الطالب",
+          "دورة المعلّم الذكي وتدريب المعلمين"
         ]
       },
       {
         "name": "التدريب والتطوير المهني",
-        "text": "نطور لمراكز التدريب سيناريوهات ومحاكاة مخصصة تحول الحقيبة التدريبية إلى ممارسة عملية، ونقدم لفرقها دورات وورش عمل في الذكاء الاصطناعي والواقع الممتد.",
+        "text": "نحوّل الحقيبة التدريبية إلى ممارسة عملية بالمحاكاة، ونقدم للفرق دورات وورش عمل في الذكاء الاصطناعي والواقع الممتد.",
         "points": [
-          "تحويل الحقائب التدريبية القائمة إلى تجارب تفاعلية",
-          "التقييم الآلي وتقارير الأداء",
-          "دورات وورش عمل في الذكاء الاصطناعي والواقع الممتد"
+          "سيناريوهات ومحاكاة مخصصة",
+          "تقييم آلي وتقارير أداء",
+          "دورات وورش عمل للفرق"
         ]
       },
       {
         "name": "الثقافة والتراث",
-        "text": "حلول رقمية وتجارب غامرة تخدم المجال الثقافي والتراثي، بتقنيات الواقع الممتد والذكاء الاصطناعي.",
-        "points": []
+        "text": "تجارب تفاعلية بالواقع الممتد تربط المحتوى الرقمي بالمكان، للمتاحف والمعارض والمواقع التراثية.",
+        "points": [
+          "نماذج ثلاثية الأبعاد للقطع والمواقع",
+          "تجارب واقع معزز وافتراضي ومختلط",
+          "للمتاحف والمعارض"
+        ]
       }
     ],
     "stack": {
-      "title": "منظومة تقنية تبنى وفق متطلبات التجربة",
-      "lead": "نوظف تقنيات الواقع الممتد والنمذجة ثلاثية الأبعاد والذكاء الاصطناعي وفق طبيعة الاستخدام، مع إمكانات لقياس الأداء عند الحاجة.",
-      "labels": [
-        "التقنيات الأساسية",
-        "قدرات مكملة"
-      ],
+      "title": "التقنية تخدم الاستخدام",
+      "lead": "نوظف الذكاء الاصطناعي والواقع الممتد والنمذجة ثلاثية الأبعاد حسب طبيعة كل استخدام، مع إمكانات لقياس الأداء عند الحاجة.",
       "core": [
+        {
+          "name": "الذكاء الاصطناعي",
+          "tag": "AI"
+        },
         {
           "name": "الواقع المعزز",
           "tag": "AR"
@@ -114,32 +109,20 @@
         {
           "name": "النمذجة ثلاثية الأبعاد",
           "tag": "3D"
-        },
-        {
-          "name": "الذكاء الاصطناعي",
-          "tag": "AI"
         }
-      ],
-      "support": [
-        "قياس الأداء",
-        "المحتوى التفاعلي",
-        "التكامل مع الأنظمة"
       ]
-    },
-    "consult": {
-      "title": "الاستشارات والتعليم",
-      "text": "استشارات ودورات وإرشاد في الذكاء الاصطناعي والواقع الممتد، يقدمها مختصون.",
-      "cta": "اعرف المزيد"
     },
     "about": {
       "eyebrow": "من نحن",
-      "title": "شركة سعودية للتجارب الغامرة الذكية",
-      "lead": "AUTOXTION شركة سعودية مقرها الرياض، تصمم وتطور تجارب غامرة ذكية تجمع بين تقنيات الواقع الممتد والذكاء الاصطناعي، لدعم التدريب والتعلم والتفاعل.",
-      "text": "نعمل مع الجهات في قطاعات الصناعة والطاقة، والأمن والسلامة، والتعليم، والتدريب والتطوير المهني، والثقافة والتراث، ونحول إجراءاتها ومحتواها ومعرفتها إلى تجارب قابلة للممارسة."
+      "title": "شركة سعودية للذكاء الاصطناعي والتجارب الغامرة",
+      "lead": "AUTOXTION شركة سعودية مقرها الرياض. نبني حلول الذكاء الاصطناعي للجهات، ونطور تجارب غامرة بالواقع الممتد للتدريب والتعلم، ونقدم الاستشارات والتعليم في المجالين.",
+      "offer_h": "ماذا نقدم",
+      "team_h": "الفريق",
+      "team_lead": "مختصون بخبرة عملية في الذكاء الاصطناعي والواقع الممتد."
     },
     "contact": {
       "title": "تواصل معنا",
-      "lead": "لطلب جلسة عرض مدتها 30 دقيقة، أو لأي استفسار حول حلولنا.",
+      "lead": "لطلب جلسة عرض مدتها 30 دقيقة، أو لأي استفسار عن خدماتنا.",
       "labels": [
         "الاسم الكامل",
         "الجهة",
@@ -151,34 +134,43 @@
       "purposes": [
         "مناقشة مشروع",
         "جلسة عرض لمشروع",
-        "برنامج لفريقي",
+        "تدريب أو استشارة لفريقي",
         "استفسار عام",
         "أخرى"
       ],
       "choose": "اختر…",
       "send": "إرسال الطلب",
       "aria": "بياناتك"
+    },
+    "offer": {
+      "title": "ماذا نقدم",
+      "lead": "مساران يكمل أحدهما الآخر: الذكاء الاصطناعي في عملك، والتجارب الغامرة في التدريب والتعلم.",
+      "ai_label": "الذكاء الاصطناعي",
+      "ai_title": "حلول الذكاء الاصطناعي",
+      "ai_text": "حلول تعمل على بيانات جهتك وأنظمتها.",
+      "ai_points": [
+        "وكلاء ينجزون مهام العمل المتكررة",
+        "مساعد معرفي يجيب من ملفات جهتك",
+        "أتمتة الإجراءات والتكامل مع أنظمتكم"
+      ],
+      "ai_cta": "اكتشف الحلول",
+      "learn_title": "الاستشارات والتعليم",
+      "learn_text": "استشارات وتدريب فرق ودورات وإرشاد في الذكاء الاصطناعي والواقع الممتد، يقدمها مختصون.",
+      "learn_cta": "اعرف المزيد",
+      "xr_label": "التجارب الغامرة",
+      "xr_lead": "تجارب بالواقع الممتد تحوّل الإجراء والدرس والمكان إلى تجربة تُمارَس."
     }
   },
   "en": {
-    "title": "AUTOXTION — Intelligent Immersive Experiences",
-    "description": "We design and develop intelligent immersive experiences with XR and AI for training, learning and engagement across industry and energy, training, education, and culture and heritage.",
+    "title": "AI & Immersive Experiences | AUTOXTION",
+    "description": "AUTOXTION is a Saudi company that builds AI solutions for organizations, develops immersive XR experiences for training and learning, and offers consulting and courses in both.",
     "hero": {
-      "eyebrow": "Intelligent Immersive Experiences",
-      "h1": "We turn knowledge into experience",
-      "lead": "We design and develop intelligent immersive experiences that combine XR and AI to support training, learning and interaction.",
-      "cta": "Contact us",
-      "cta2": "Explore our solutions"
+      "eyebrow": "AI & Immersive Experiences",
+      "h1": "We turn knowledge into work and experience",
+      "lead": "We build AI solutions that get work done inside your organization, develop immersive XR experiences for training and learning, and offer consulting and learning for your teams.",
+      "cta": "Contact Us",
+      "cta2": "Explore What We Offer"
     },
-    "ready": {
-      "title": "Building readiness through practice",
-      "text": "We develop immersive training and simulation environments that turn procedures and scenarios into applied practice, with capabilities for performance measurement and documented training outcomes.",
-      "cta": "Request a 30-minute demo",
-      "cta_purpose": "Project demo session",
-      "image": "feature-train",
-      "alt": "A trainee in a VR headset practising closing a valve in a simulated facility, while an instructor follows his performance on a tablet"
-    },
-    "solutions_title": "Our solutions",
     "solutions": [
       {
         "slug": "training-simulation",
@@ -206,60 +198,64 @@
       }
     ],
     "sectors_title": "Sectors",
-    "sectors_lead": "Solutions adapted to the requirements of different sectors.",
+    "sectors_lead": "AI and XR, applied to what each sector needs.",
     "sectors_image_alt": "The sectors AUTOXTION serves in one scene: an industrial plant, emergency training, a classroom and a heritage site",
     "sectors": [
       {
-        "name": "Industry & Energy",
-        "text": "Training in operating procedures, safety and emergency response, built on local regulatory requirements, inside a simulation of the site itself, without putting people or equipment at risk, and with a documented assessment of every trainee.",
+        "name": "Government & Companies",
+        "text": "AI solutions that work on the organization's data and systems, and consulting that finds where AI adds clear value.",
         "points": [
-          "Equipment operation and operating procedures",
-          "Safety and emergency scenarios, built on local regulatory requirements",
-          "Automated assessment and performance reports"
+          "Agents and a knowledge assistant on your files",
+          "Automation of repetitive procedures",
+          "AI readiness assessment and team training"
         ]
       },
       {
-        "name": "Safety & Security",
-        "text": "Safety and emergency-response training based on local regulatory requirements, in a setting that mirrors the workplace, without exposing people or equipment to operational risk.",
+        "name": "Industry, Energy & Safety",
+        "text": "Training in operating procedures, safety and emergency response inside a simulation of the site, built on local regulatory requirements, without putting people or equipment at risk.",
         "points": [
+          "Equipment operation and operating procedures",
           "Safety and emergency scenarios",
-          "Every decision and its timing recorded, and turned into a clear report for the supervisor",
-          "Converting existing training material into interactive experiences"
+          "A documented assessment of every trainee",
+          "A smart assistant on operating manuals and procedures"
         ]
       },
       {
         "name": "Education",
-        "text": "For schools, universities and education authorities: immersive learning that complements the curriculum, works in the classroom and the lab, and can be accessed by students on their phones.",
+        "text": "For schools, universities and education authorities: immersive learning that complements the curriculum, and training for teachers on AI tools.",
         "points": [
-          "Immersive lessons built on the curriculum",
-          "Safe virtual labs and simulations",
-          "3D models explored from every angle",
-          "AR experiences in the classroom and on the phone"
+          "Immersive lessons and virtual labs built on the curriculum",
+          "3D models and AR on the student's phone",
+          "The Smart Teacher course and teacher training"
         ]
       },
       {
         "name": "Training & Professional Development",
-        "text": "For training centers, we develop custom scenarios and simulations that turn a training package into hands-on practice, and offer their teams courses and workshops in AI and XR.",
+        "text": "We turn a training package into hands-on practice through simulation, and offer teams courses and workshops in AI and XR.",
         "points": [
-          "Converting existing training material into interactive experiences",
+          "Custom scenarios and simulations",
           "Automated assessment and performance reports",
-          "Courses and hands-on workshops in AI and XR"
+          "Courses and workshops for teams"
         ]
       },
       {
         "name": "Culture & Heritage",
-        "text": "Digital solutions and immersive experiences serving the cultural and heritage field, with extended reality and artificial intelligence technologies.",
-        "points": []
+        "text": "Interactive XR experiences that connect digital content with the place, for museums, exhibitions and heritage sites.",
+        "points": [
+          "3D models of objects and sites",
+          "AR, VR and MR experiences",
+          "For museums and exhibitions"
+        ]
       }
     ],
     "stack": {
-      "title": "A technology stack shaped around the experience",
-      "lead": "We apply XR, 3D and AI according to the use case, with performance measurement capabilities where required.",
-      "labels": [
-        "Core technologies",
-        "Supporting capabilities"
-      ],
+      "title": "Technology That Serves the Use Case",
+      "lead": "We apply AI, XR and 3D according to each use case, with performance measurement where required.",
       "core": [
+        {
+          "name": "Artificial Intelligence",
+          "tag": "AI"
+        },
         {
           "name": "Augmented Reality",
           "tag": "AR"
@@ -275,32 +271,20 @@
         {
           "name": "3D Modelling",
           "tag": "3D"
-        },
-        {
-          "name": "Artificial Intelligence",
-          "tag": "AI"
         }
-      ],
-      "support": [
-        "Performance Measurement",
-        "Interactive Content",
-        "Systems Integration"
       ]
-    },
-    "consult": {
-      "title": "Consulting & Learning",
-      "text": "Consulting, courses and mentoring in AI and XR, from our specialists.",
-      "cta": "Learn more"
     },
     "about": {
       "eyebrow": "About",
-      "title": "A Saudi company for intelligent immersive experiences",
-      "lead": "AUTOXTION is a Saudi company based in Riyadh. We design and develop intelligent immersive experiences that combine XR and AI to support training, learning and interaction.",
-      "text": "We work with organizations in industry and energy, safety and security, education, professional development, and culture and heritage, turning their procedures, content and knowledge into experiences people can practise."
+      "title": "A Saudi Company for AI and Immersive Experiences",
+      "lead": "AUTOXTION is a Saudi company based in Riyadh. We build AI solutions for organizations, develop immersive XR experiences for training and learning, and offer consulting and learning in both.",
+      "offer_h": "What We Offer",
+      "team_h": "Our Team",
+      "team_lead": "Specialists with hands-on experience in AI and extended reality."
     },
     "contact": {
       "title": "Contact us",
-      "lead": "To request a 30-minute demo session, or for any enquiry about our solutions.",
+      "lead": "To request a 30-minute demo session, or for any inquiry about our work.",
       "labels": [
         "Full name",
         "Organization",
@@ -312,13 +296,31 @@
       "purposes": [
         "Discuss a project",
         "Project demo session",
-        "A program for my team",
+        "Training or consulting for my team",
         "General inquiry",
         "Other"
       ],
       "choose": "Choose…",
       "send": "Send request",
       "aria": "Your details"
+    },
+    "offer": {
+      "title": "What We Offer",
+      "lead": "Two tracks that complete each other: AI in your work, and immersive experiences in training and learning.",
+      "ai_label": "Artificial Intelligence",
+      "ai_title": "AI Solutions",
+      "ai_text": "Solutions that work on your organization's data and systems.",
+      "ai_points": [
+        "Agents that handle repetitive work tasks",
+        "A knowledge assistant that answers from your files",
+        "Process automation and integration with your systems"
+      ],
+      "ai_cta": "Explore the Solutions",
+      "learn_title": "Consulting & Learning",
+      "learn_text": "Consulting, team training, courses and mentoring in AI and XR, from our specialists.",
+      "learn_cta": "Learn More",
+      "xr_label": "Immersive Experiences",
+      "xr_lead": "XR experiences that turn a procedure, a lesson or a place into something people practice."
     }
   }
 }

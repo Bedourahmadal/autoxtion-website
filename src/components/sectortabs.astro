@@ -15,6 +15,7 @@ const src = (w: number) => `/assets/img/sectors-${w}.webp`;
 <section id={id} class="py-20 scroll-mt-8">
   <div class="max-w-(--breakpoint-xl) mx-auto px-5">
     <div class="text-center">
+      <span class="block mx-auto w-10 h-1 rounded-full bg-accent mb-5" aria-hidden="true"></span>
       <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{title}</h2>
       <p class="text-lg mt-4 text-slate-600">{lead}</p>
     </div>
@@ -28,10 +29,10 @@ const src = (w: number) => `/assets/img/sectors-${w}.webp`;
             aria-controls={`panel-${i}`}
             aria-selected={i === 0 ? "true" : "false"}
             tabindex={i === 0 ? undefined : -1}
-            class="tab relative overflow-hidden flex items-center gap-3 text-start p-3 rounded-lg border border-[#E2E2E2] bg-[#F5F5F5] font-semibold transition hover:bg-[#EBEBEB] aria-selected:bg-black aria-selected:text-white aria-selected:border-black">
+            class="tab relative overflow-hidden flex items-center gap-3 text-start p-3 rounded-lg border border-[#E2E2E2] bg-[#F5F5F5] font-semibold transition hover:bg-[#EBEBEB] aria-selected:bg-accent aria-selected:text-black aria-selected:border-accent">
             <span class="grid place-items-center shrink-0 w-8 h-8 rounded-md border border-[#E2E2E2] bg-white text-sm text-black">{i + 1}</span>
             <span class="leading-snug">{s.name}</span>
-            <span class="tab-bar absolute start-0 bottom-0 h-[3px] w-0 bg-white opacity-70" aria-hidden="true"></span>
+            <span class="tab-bar absolute start-0 bottom-0 h-[3px] w-0 bg-black opacity-50" aria-hidden="true"></span>
           </button>
         ))}
       </div>
@@ -53,7 +54,7 @@ const src = (w: number) => `/assets/img/sectors-${w}.webp`;
               <p class="text-lg mt-4 text-slate-600 leading-relaxed">{s.text}</p>
               <ul class="grid gap-2 mt-6">
                 {s.points.map((p) => (
-                  <li class="relative ps-5 before:absolute before:start-0 before:top-[0.8em] before:w-2 before:h-0.5 before:bg-black">{p}</li>
+                  <li class="relative ps-5 before:absolute before:start-0 before:top-[0.8em] before:w-2 before:h-0.5 before:bg-accent">{p}</li>
                 ))}
               </ul>
             </div>

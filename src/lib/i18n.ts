@@ -1,7 +1,8 @@
 // Strings shared by every page, and the address of each page in both languages.
 export type Lang = 'ar' | 'en';
 
-export const SOLUTION_SLUGS = ['training-simulation', 'immersive-learning', 'interactive-xr'] as const;
+// AI first: it is the company's main line of work, the immersive solutions follow
+export const SOLUTION_SLUGS = ['ai-solutions', 'training-simulation', 'immersive-learning', 'interactive-xr'] as const;
 
 /** `/x/` in Arabic, `/en/x/` in English. */
 export const href = (lang: Lang, path = '') => (lang === 'en' ? '/en/' : '/') + path.replace(/^\//, '');
@@ -30,6 +31,7 @@ export const UI = {
     contact: 'تواصل معنا',
     consulting: 'الاستشارات والتعليم',
     solutionNames: {
+      'ai-solutions': 'حلول الذكاء الاصطناعي',
       'training-simulation': 'التدريب والمحاكاة الغامرة',
       'immersive-learning': 'التعلم الغامر',
       'interactive-xr': 'التجارب التفاعلية بالواقع الممتد',
@@ -39,11 +41,12 @@ export const UI = {
     company: 'الشركة',
     reach: 'تواصل',
     city: 'الرياض، المملكة العربية السعودية',
-    blurb: 'AUTOXTION شركة سعودية تصمم وتطور تجارب غامرة ذكية، مقرها الرياض.',
+    blurb: 'AUTOXTION شركة سعودية مقرها الرياض، تبني حلول الذكاء الاصطناعي وتطور التجارب الغامرة.',
     rights: 'جميع الحقوق محفوظة',
     whatsapp: 'راسلنا عبر واتساب',
     whatsappText: 'مرحبا AUTOXTION، أرغب بالتعرف على خدماتكم.',
     details: 'التفاصيل',
+    others: 'حلول أخرى',
     cc: 'رمز الدولة',
     required: 'هذا الحقل مطلوب',
     badEmail: 'أدخل بريدًا إلكترونيًا صحيحًا، مثل name@company.com',
@@ -61,9 +64,10 @@ export const UI = {
     solutions: 'Solutions',
     sectors: 'Sectors',
     about: 'About',
-    contact: 'Contact us',
+    contact: 'Contact Us',
     consulting: 'Consulting & Learning',
     solutionNames: {
+      'ai-solutions': 'AI Solutions',
       'training-simulation': 'Immersive Training & Simulation',
       'immersive-learning': 'Immersive Learning',
       'interactive-xr': 'Interactive XR Experiences',
@@ -73,11 +77,12 @@ export const UI = {
     company: 'Company',
     reach: 'Contact',
     city: 'Riyadh, Saudi Arabia',
-    blurb: 'AUTOXTION is a Saudi company that designs and develops intelligent immersive experiences, based in Riyadh.',
+    blurb: 'AUTOXTION is a Saudi company based in Riyadh that builds AI solutions and develops immersive experiences.',
     rights: 'All rights reserved',
     whatsapp: 'Message us on WhatsApp',
     whatsappText: 'Hello AUTOXTION, I would like to learn more about your work.',
     details: 'Details',
+    others: 'More Solutions',
     cc: 'Country code',
     required: 'This field is required',
     badEmail: 'Enter a valid email address, such as name@company.com',

@@ -4,11 +4,18 @@ import Container from "@/components/container.astro";
 import Sectionhead from "@/components/sectionhead.astro";
 import Cta from "@/components/cta.astro";
 import { Icon } from "astro-icon/components";
-import { href, SOLUTION_SLUGS, type Lang } from "@/lib/i18n";
+import { UI, href, SOLUTION_SLUGS, type Lang } from "@/lib/i18n";
 import data from "@/data/solutions.json";
 
 const { lang, slug } = Astro.props as { lang: Lang; slug: (typeof SOLUTION_SLUGS)[number] };
 const d = data[slug][lang];
+const t = UI[lang];
+const arrow = lang === "ar" ? "←" : "→";
+// the way on: the other solutions and consulting, so no page is a dead end
+const others = [
+  ...SOLUTION_SLUGS.filter((s) => s !== slug).map((s) => ({ title: t.solutionNames[s], link: href(lang, `solutions/${s}/`) })),
+  { title: t.consulting, link: href(lang, "consulting/") },
+];
 const img = (name: string) => `/assets/img/${name}-1000.webp`;
 const srcset = (name: string) => [700, 1000, 1536].map((w) => `/assets/img/${name}-${w}.webp ${w}w`).join(", ");
 const demo = href(lang, `?purpose=${encodeURIComponent(lang === "ar" ? "جلسة عرض لمشروع" : "Project demo session")}#contact`);
@@ -33,8 +40,8 @@ const demo = href(lang, `?purpose=${encodeURIComponent(lang === "ar" ? "جلسة
       <div class="grid sm:grid-cols-2 gap-x-12 gap-y-10 mt-10">
         {d.items.map((item) => (
           <div class="flex gap-4 items-start">
-            <div class="mt-1 bg-black rounded-full p-2 w-8 h-8 shrink-0">
-              <Icon class="text-white" name="bx:check" />
+            <div class="mt-1 bg-accent rounded-full p-2 w-8 h-8 shrink-0">
+              <Icon class="text-black" name="bx:check" />
             </div>
             <div>
               <h3 class="font-semibold text-lg">{item.title}</h3>
@@ -46,7 +53,7 @@ const demo = href(lang, `?purpose=${encodeURIComponent(lang === "ar" ? "جلسة
     </div>
 
     {d.why && (
-      <div class="mx-auto max-w-4xl mt-20 border-s-[3px] border-black ps-6">
+      <div class="mx-auto max-w-4xl mt-20 border-s-[3px] border-accent ps-6">
         <h2 class="font-bold text-2xl lg:text-3xl text-gray-800">{d.why.title}</h2>
         <p class="text-lg leading-relaxed text-slate-500 mt-3">{d.why.text}</p>
       </div>
@@ -69,5 +76,18 @@ const demo = href(lang, `?purpose=${encodeURIComponent(lang === "ar" ? "جلسة
     </div>
 
     <Cta title={d.demo_title} text={d.demo_text} button={{ text: d.demo_cta, href: demo }} />
+
+    <nav class="mx-auto max-w-4xl mt-16" aria-labelledby="others-h">
+      <h2 id="others-h" class="text-sm font-semibold text-slate-500">{t.others}</h2>
+      <ul class="grid sm:grid-cols-2 gap-3 mt-4">
+        {others.map((x) => (
+          <li>
+            <a href={x.link} class="flex items-center justify-between gap-3 rounded-lg border border-[#E2E2E2] px-5 py-4 font-semibold transition hover:border-accent">
+              {x.title} <span class="text-accent-ink" aria-hidden="true">{arrow}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </Container>
 </Layout>

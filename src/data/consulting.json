@@ -60,7 +60,8 @@
           "تحديد المسار",
           "خطة التعلّم",
           "السيرة والمقابلات"
-        ]
+        ],
+        "الطلاب والخريجون ومن يبدأ في المجال التقني"
       ],
       [
         "إرشاد المشاريع",
@@ -69,16 +70,18 @@
           "تحديد النطاق",
           "اختيار الأدوات",
           "مراجعة التقدّم"
-        ]
+        ],
+        "الأفراد والفرق الناشئة"
       ],
       [
-        "إرشاد الهاكاثونات",
-        "دعم لفريقك قبل الهاكاثون وأثناءه.",
+        "مرشدون للهاكاثونات",
+        "تنظم جهتك هاكاثونًا؟ نوفّر مرشدين مختصين في الذكاء الاصطناعي والواقع الممتد يدعمون الفرق المشاركة.",
         [
-          "صقل الفكرة",
-          "بناء النموذج",
-          "العرض أمام التحكيم"
-        ]
+          "إرشاد الفرق خلال أيام الهاكاثون",
+          "دعم تقني في بناء النماذج الأولية",
+          "تجهيز الفرق للعرض أمام التحكيم"
+        ],
+        "الجهات المنظمة للهاكاثونات"
       ]
     ],
     "courses_h": "الدورات",
@@ -246,13 +249,14 @@
       ],
       [
         "ما الفرق بين الاستشارة والإرشاد؟",
-        "الاستشارة تركز على سؤال أو تحدٍ محدد في عملك. الإرشاد متابعة لك أو لمشروعك: مسارك المهني، أو مشروعك من الفكرة إلى النموذج الأولي، أو فريقك في هاكاثون."
+        "الاستشارة تركز على سؤال أو تحدٍ محدد في عملك. الإرشاد متابعة لك أو لمشروعك: مسارك المهني، أو مشروعك من الفكرة إلى النموذج الأولي، ونوفّر أيضًا مرشدين للهاكاثونات التي تنظمها الجهات."
       ],
       [
         "هل تقدمون تدريبًا مخصصًا للجهات؟",
         "نعم، نقدم ورشًا عملية لفريقك على أدوات الذكاء الاصطناعي، نصممها حسب طبيعة عملكم. اطلبها من النموذج واختر «تدريب الفرق على الذكاء الاصطناعي»."
       ]
-    ]
+    ],
+    "mentor_topics_l": "ما يشمله"
   },
   "en": {
     "title": "Consulting & Learning | AUTOXTION",
@@ -317,7 +321,8 @@
           "Choosing a path",
           "Learning plan",
           "CV and interviews"
-        ]
+        ],
+        "Students, graduates and people starting in tech"
       ],
       [
         "Project Mentoring",
@@ -326,16 +331,18 @@
           "Scoping",
           "Choosing tools",
           "Progress reviews"
-        ]
+        ],
+        "Individuals and early-stage teams"
       ],
       [
-        "Hackathon Mentoring",
-        "Support for your team before and during a hackathon.",
+        "Mentors for Hackathons",
+        "Running a hackathon? We provide AI and XR mentors to support the participating teams.",
         [
-          "Sharpening the idea",
-          "Building the prototype",
-          "Pitching to judges"
-        ]
+          "Mentoring teams during the hackathon",
+          "Technical help building prototypes",
+          "Preparing teams to pitch to judges"
+        ],
+        "Hackathon organizers"
       ]
     ],
     "courses_h": "Courses",
@@ -503,13 +510,14 @@
       ],
       [
         "What is the difference between consulting and mentoring?",
-        "A consultation focuses on a specific question or challenge in your work. Mentoring follows you or your project: your career path, your project from idea to prototype, or your team at a hackathon."
+        "A consultation focuses on a specific question or challenge in your work. Mentoring follows you or your project: your career path, your project from idea to prototype, and we also provide mentors for hackathons that organizations run."
       ],
       [
         "Do you offer custom training for organizations?",
         "Yes. We run hands-on workshops on AI tools for your team, designed around how you work. Request one from the form and choose \"AI Team Training\"."
       ]
-    ]
+    ],
+    "mentor_topics_l": "What's included"
   },
   "show_prices": false
 }

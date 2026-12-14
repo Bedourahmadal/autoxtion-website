@@ -19,7 +19,7 @@ const first = (p: { short?: string; name: string }) => p.short ?? p.name.split("
 
 const arrow = lang === "ar" ? "←" : "→";
 const services = (d.items as Item[]).map(([title, text, chips]) => ({ title, text, option: title, chips }));
-const mentoring = (d.mentoring as [string, string, string[]][]).map(([title, text, topics]) => ({ title, text, topics }));
+const mentoring = (d.mentoring as [string, string, string[], string][]).map(([title, text, topics, audience]) => ({ title, text, topics, audience }));
 const toCard = ([title, text, topics, audience, level]: Course) => ({ title, text, topics, audience, level: d.levels[level] });
 // AI first: it is what most visitors come for
 const tabs = [
@@ -73,7 +73,7 @@ const bar = "block mx-auto w-10 h-1 rounded-full bg-accent mb-5";
 
       <div class="mt-16">
         <h3 class="text-2xl lg:text-3xl font-bold text-center">{d.mentor_h}</h3>
-        <ProgramCards cards={mentoring} status={d.now} open cta={d.mentor_cta} topicsLabel={d.topics_l} />
+        <ProgramCards cards={mentoring} status={d.now} open cta={d.mentor_cta} forLabel={d.for_l} topicsLabel={d.mentor_topics_l} />
       </div>
 
       <div class="mt-20" data-tabs>

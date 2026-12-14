@@ -1,42 +1,79 @@
 ---
+// About: who we are, the two tracks (linking to their pages), how we choose technology, and the team.
+// The team's bios are the ones on the consulting page, read from the same file so they never drift.
 import Layout from "@/layouts/Layout.astro";
 import Container from "@/components/container.astro";
 import Sectionhead from "@/components/sectionhead.astro";
 import Cta from "@/components/cta.astro";
 import { UI, href, type Lang } from "@/lib/i18n";
 import data from "@/data/home.json";
+import consulting from "@/data/consulting.json";
 
 const { lang } = Astro.props as { lang: Lang };
 const d = data[lang];
+const a = d.about;
+const o = d.offer;
 const t = UI[lang];
+const arrow = lang === "ar" ? "←" : "→";
+const tracks = [
+  { title: o.ai_title, text: o.ai_text, link: href(lang, "solutions/ai-solutions/") },
+  { title: o.learn_title, text: o.learn_text, link: href(lang, "consulting/") },
+  { title: o.xr_label, text: o.xr_lead, link: href(lang, "#solutions") },
+];
+const bar = "block w-10 h-1 rounded-full bg-accent mb-5";
 ---
 
-<Layout lang={lang} title={`${d.about.eyebrow} | AUTOXTION`} description={d.about.lead}>
+<Layout lang={lang} title={`${a.eyebrow} | AUTOXTION`} description={a.lead}>
   <Container>
     <Sectionhead>
-      <Fragment slot="title">{d.about.eyebrow}</Fragment>
-      <Fragment slot="desc">{d.about.title}</Fragment>
+      <Fragment slot="title">{a.eyebrow}</Fragment>
+      <Fragment slot="desc">{a.title}</Fragment>
     </Sectionhead>
 
-    <div class="flex flex-col gap-3 mx-auto max-w-4xl mt-16">
-      <h2 class="font-bold text-3xl text-gray-800">
-        {d.hero.h1}
-      </h2>
-      <p class="text-lg leading-relaxed text-slate-500">
-        {d.about.lead}
-      </p>
-      <p class="text-lg leading-relaxed text-slate-500">
-        {d.about.text}
-      </p>
-    </div>
-    <div class="flex flex-col gap-3 mx-auto max-w-4xl mt-16">
-      <h2 class="font-bold text-3xl text-gray-800">
-        {d.stack.title}
-      </h2>
-      <p class="text-lg leading-relaxed text-slate-500">
-        {d.stack.lead}
-      </p>
-    </div>
+    <p class="mx-auto max-w-3xl mt-10 text-lg md:text-xl leading-relaxed text-slate-600 text-center">{a.lead}</p>
+
+    <section class="mx-auto max-w-5xl mt-20" aria-labelledby="offer-h">
+      <span class={bar} aria-hidden="true"></span>
+      <h2 id="offer-h" class="text-3xl lg:text-4xl font-bold lg:tracking-tight">{a.offer_h}</h2>
+      <ul class="grid md:grid-cols-3 gap-6 mt-8">
+        {tracks.map((x) => (
+          <li>
+            <a href={x.link} class="group flex flex-col h-full rounded-xl border border-[#DEDEDC] bg-[#F5F5F3] p-7 transition hover:border-accent">
+              <h3 class="text-xl font-bold">{x.title}</h3>
+              <p class="mt-2 text-slate-600 leading-relaxed">{x.text}</p>
+              <span class="mt-auto pt-5 text-accent-ink font-semibold" aria-hidden="true">{arrow}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="mx-auto max-w-5xl mt-20" aria-labelledby="stack-h">
+      <span class={bar} aria-hidden="true"></span>
+      <h2 id="stack-h" class="text-3xl lg:text-4xl font-bold lg:tracking-tight">{d.stack.title}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-slate-600 max-w-3xl">{d.stack.lead}</p>
+      <ul class="flex flex-wrap gap-2.5 mt-6" dir="ltr">
+        {d.stack.core.map((c) => (
+          <li title={c.name} class="rounded-full border border-black px-4 py-1.5 text-sm font-semibold tracking-wider">{c.tag}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="mx-auto max-w-5xl mt-20" aria-labelledby="team-h">
+      <span class={bar} aria-hidden="true"></span>
+      <h2 id="team-h" class="text-3xl lg:text-4xl font-bold lg:tracking-tight">{a.team_h}</h2>
+      <p class="mt-4 text-lg text-slate-600">{a.team_lead}</p>
+      <div class="grid md:grid-cols-2 gap-6 mt-8">
+        {consulting[lang].people.map((m) => (
+          <article class="rounded-xl border border-[#E2E2E2] p-7">
+            <h3 class="text-2xl font-bold">{m.name}</h3>
+            <p class="mt-1 text-sm font-semibold text-accent-ink">{m.role}</p>
+            <p class="mt-4 text-slate-600 leading-relaxed">{m.bio}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
     <Cta title={d.contact.title} text={d.contact.lead} button={{ text: t.contact, href: href(lang, "#contact") }} />
   </Container>
 </Layout>
