@@ -28,7 +28,7 @@ export const UI = {
     sectors: 'القطاعات',
     about: 'من نحن',
     contact: 'تواصل معنا',
-    consulting: 'الاستشارات والبرامج المهنية',
+    consulting: 'الاستشارات والتعليم',
     solutionNames: {
       'training-simulation': 'التدريب والمحاكاة الغامرة',
       'immersive-learning': 'التعلم الغامر',
@@ -62,7 +62,7 @@ export const UI = {
     sectors: 'Sectors',
     about: 'About',
     contact: 'Contact us',
-    consulting: 'Consulting & Professional Programs',
+    consulting: 'Consulting & Learning',
     solutionNames: {
       'training-simulation': 'Immersive Training & Simulation',
       'immersive-learning': 'Immersive Learning',

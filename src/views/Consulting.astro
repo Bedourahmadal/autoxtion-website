@@ -13,15 +13,20 @@ import data from "@/data/consulting.json";
 const { lang } = Astro.props as { lang: Lang };
 const d = data[lang];
 type Item = [string, string, string, string[] | null];
-type Prog = [string, string, string, string];
+type Course = [string, string, string[], string, number];
 const items = d.items as Item[];
-const progs = d.progs as Prog[];
+const rows = d.courses as Course[];
 const kickers = ["AI SYSTEMS", "AI & XR TECHNOLOGIES"];
 const first = (p: { short?: string; name: string }) => p.short ?? p.name.split(" ")[0];
 
 const arrow = lang === "ar" ? "←" : "→";
 const services = items.map(([title, text, , chips]) => ({ title, text, option: title, chips }));
-const programs = progs.map(([title, tag, text, option]) => ({ title, text, option, tag }));
+const toCard = ([title, text, topics, audience, level]: Course) => ({ title, text, topics, audience, level: d.levels[level] });
+const groups = [
+  { heading: d.ai_h, cta: d.prog_cta, status: d.soon, cards: rows.map(toCard) },
+  { heading: d.xr_h, cta: d.prog_cta, status: d.soon, cards: (d.xr_courses as Course[]).map(toCard) },
+  { heading: d.mentor_h, cta: d.mentor_cta, status: undefined, cards: (d.mentoring as [string, string, string[]][]).map(([title, text, topics]) => ({ title, text, topics })) },
+];
 ---
 
 <Layout lang={lang} title={d.title} description={d.desc}>
@@ -42,12 +47,16 @@ const programs = progs.map(([title, tag, text, option]) => ({ title, text, optio
         <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.prog_h}</h2>
         <p class="text-lg mt-4 text-white/70">{d.prog_lead}</p>
       </div>
-      <ProgramCards cards={programs} />
+      {groups.map((g) => (
+        <div class="mt-16">
+          <h3 class="text-2xl lg:text-3xl font-bold text-center">{g.heading}</h3>
+          <ProgramCards cards={g.cards} soon={g.status} cta={g.cta} />
+        </div>
+      ))}
     </div>
   </section>
 
   <Container>
-
     <div class="mt-24 text-center">
       <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">{d.team_h}</h2>
       <p class="text-lg mt-4 text-slate-600">{d.team_lead}</p>
@@ -92,7 +101,7 @@ const programs = progs.map(([title, tag, text, option]) => ({ title, text, optio
           aria={d.aria}
           labels={{ name: d.name, company: d.company, email: d.email, phone: d.phone, purpose: d.type_l, notes: d.notes }}
           choose={d.choose}
-          purposes={[...items.map((x) => x[0]), ...progs.map((x) => x[3]), d.unsure]}
+          purposes={[...items.map((x) => x[0]), ...groups.flatMap((g) => g.cards.map((c) => c.title)), d.unsure]}
           send={d.send}
           notesPlaceholder={d.ph}
           notesRequired
