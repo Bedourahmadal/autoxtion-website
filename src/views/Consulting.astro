@@ -28,7 +28,7 @@ const tabs = [
 ].map((t) => ({ ...t, cards: t.rows.map(toCard) }));
 // the comparison table: every course with its area, level, audience and price (none yet: announced on opening)
 const compare = tabs.flatMap((t) => t.rows.map(([title, , , audience, level, price]) => ({ title, area: t.label, level: d.levels[level], audience, price })));
-// a short orange line above section headings
+// a short accent line above section headings
 const bar = "block mx-auto w-10 h-1 rounded-full bg-accent mb-5";
 ---
 
@@ -88,7 +88,7 @@ const bar = "block mx-auto w-10 h-1 rounded-full bg-accent mb-5";
               aria-controls={`panel-${t.id}`}
               aria-selected={i === 0 ? "true" : "false"}
               tabindex={i === 0 ? 0 : -1}
-              class="rounded-full border border-white/30 px-5 py-2 font-semibold text-white/80 transition hover:border-accent aria-selected:bg-accent aria-selected:text-black aria-selected:border-accent">
+              class="rounded-full border border-white/30 px-5 py-2 font-semibold text-white/80 transition hover:border-accent aria-selected:bg-accent-glow aria-selected:text-black aria-selected:border-accent-glow">
               {t.label}
             </button>
           ))}
@@ -154,7 +154,7 @@ const bar = "block mx-auto w-10 h-1 rounded-full bg-accent mb-5";
           <details class="group py-5">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-lg [&::-webkit-details-marker]:hidden">
               {q}
-              <span class="grid place-items-center shrink-0 w-8 h-8 rounded-full border border-accent text-accent-ink transition group-open:rotate-45 group-open:bg-accent group-open:text-black" aria-hidden="true">+</span>
+              <span class="grid place-items-center shrink-0 w-8 h-8 rounded-full border border-accent text-accent-ink transition group-open:rotate-45 group-open:bg-accent group-open:text-white" aria-hidden="true">+</span>
             </summary>
             <p class="mt-3 text-slate-600 leading-relaxed">{a}</p>
           </details>

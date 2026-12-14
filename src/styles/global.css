@@ -9,9 +9,11 @@
     'Segoe UI Symbol', 'Noto Color Emoji';
   /* the one warm colour on a black-and-white site, used in small touches only:
      accent for marks and fills (with black text on it), accent-ink for text on white */
-  --color-accent: #f2762e;
-  --color-accent-ink: #b54a10;
-  --color-accent-soft: #fdeee3;
+  --color-accent: #0a7e8f;
+  --color-accent-ink: #086777;
+  --color-accent-soft: #e2f6f8;
+  /* the lighter mint of the old site, for the accent on black */
+  --color-accent-glow: #8ff0e0;
 }
 
 /*

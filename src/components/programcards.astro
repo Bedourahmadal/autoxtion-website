@@ -4,7 +4,7 @@
 interface Props {
   cards: { title: string; text: string; topics: string[]; level?: string; audience?: string }[];
   status?: string;
-  /** open: available now (filled orange); otherwise coming soon (orange outline) */
+  /** open: available now (filled); otherwise coming soon (outline) */
   open?: boolean;
   cta: string;
   forLabel?: string;
@@ -21,7 +21,7 @@ const { cards, status, open = false, cta, forLabel, topicsLabel } = Astro.props;
         <div class="flex gap-2 text-xs font-semibold mb-5">
           {c.level && <span class="rounded-md bg-white text-black px-2.5 py-1">{c.level}</span>}
           {status && (
-            <span class:list={["ms-auto rounded-md px-2.5 py-1", open ? "bg-accent text-black" : "border border-accent/70 text-accent"]}>{status}</span>
+            <span class:list={["ms-auto rounded-md px-2.5 py-1", open ? "bg-accent-glow text-black" : "border border-accent-glow/60 text-accent-glow"]}>{status}</span>
           )}
         </div>
       )}
@@ -29,10 +29,10 @@ const { cards, status, open = false, cta, forLabel, topicsLabel } = Astro.props;
       <p class="mt-3 text-white/65 leading-relaxed">{c.text}</p>
       {c.audience && forLabel && <p class="mt-3 text-sm text-white/80"><span class="font-semibold text-white">{forLabel}:</span> {c.audience}</p>}
       {topicsLabel && <p class="mt-4 text-sm font-semibold text-white">{topicsLabel}</p>}
-      <ul class:list={["mb-6 list-disc ps-5 text-white/80 space-y-1 marker:text-accent", topicsLabel ? "mt-2" : "mt-4"]}>
+      <ul class:list={["mb-6 list-disc ps-5 text-white/80 space-y-1 marker:text-accent-glow", topicsLabel ? "mt-2" : "mt-4"]}>
         {c.topics.map((t) => <li>{t}</li>)}
       </ul>
-      <a href="#request" data-open-form={c.title} class="mt-auto block text-center rounded-md bg-white text-black font-semibold py-3 transition hover:bg-accent">{cta}</a>
+      <a href="#request" data-open-form={c.title} class="mt-auto block text-center rounded-md bg-white text-black font-semibold py-3 transition hover:bg-accent-glow">{cta}</a>
     </li>
   ))}
 </ul>

@@ -29,10 +29,10 @@ const src = (w: number) => `/assets/img/sectors-${w}.webp`;
             aria-controls={`panel-${i}`}
             aria-selected={i === 0 ? "true" : "false"}
             tabindex={i === 0 ? undefined : -1}
-            class="tab relative overflow-hidden flex items-center gap-2.5 sm:gap-3 text-start p-3 rounded-lg text-sm sm:text-base border border-[#E2E2E2] bg-[#F5F5F5] font-semibold transition hover:bg-[#EBEBEB] aria-selected:bg-accent aria-selected:text-black aria-selected:border-accent">
+            class="tab relative overflow-hidden flex items-center gap-2.5 sm:gap-3 text-start p-3 rounded-lg text-sm sm:text-base border border-[#E2E2E2] bg-[#F5F5F5] font-semibold transition hover:bg-[#EBEBEB] aria-selected:bg-accent aria-selected:text-white aria-selected:border-accent">
             <span class="grid place-items-center shrink-0 w-8 h-8 rounded-md border border-[#E2E2E2] bg-white text-sm text-black">{i + 1}</span>
             <span class="leading-snug min-w-0 break-words hyphens-auto">{s.name}</span>
-            <span class="tab-bar absolute start-0 bottom-0 h-[3px] w-0 bg-black opacity-50" aria-hidden="true"></span>
+            <span class="tab-bar absolute start-0 bottom-0 h-[3px] w-0 bg-white opacity-60" aria-hidden="true"></span>
           </button>
         ))}
       </div>
